@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-green: #1E4939;
+  --color-brand-green-dark: #133126;
+  --color-brand-green-light: #2B634E;
+  --color-brand-gold: #C59B57;
+  --color-brand-gold-light: #D8B478;
+  --color-brand-offwhite: #F7F6F2;
+  --color-brand-stone: #E5E3DC;
+  --color-brand-charcoal: #1C211E;
+  --color-brand-muted: #5A635E;
+
+  --font-display: "Plus Jakarta Sans", "Vazirmatn", sans-serif;
+  --font-sans: "DM Sans", "Vazirmatn", sans-serif;
+  --font-persian: "Vazirmatn", sans-serif;
+  --font-mono: "JetBrains Mono", "Vazirmatn", monospace;
+}
+
+@layer base {
+  html[lang="en"] body {
+    font-family: "DM Sans", sans-serif;
+  }
+
+  html[lang="en"] h1,
+  html[lang="en"] h2,
+  html[lang="en"] h3,
+  html[lang="en"] h4,
+  html[lang="en"] .font-display {
+    font-family: "Plus Jakarta Sans", sans-serif;
+  }
+
+  html[lang="fa"] body,
+  html[lang="fa"] h1,
+  html[lang="fa"] h2,
+  html[lang="fa"] h3,
+  html[lang="fa"] h4,
+  html[lang="fa"] .font-display {
+    font-family: "Vazirmatn", sans-serif;
+    letter-spacing: 0;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Universal RGBA Scrims (guaranteed contrast across all browsers & WebViews) */
+.hero-scrim-directional {
+  background: linear-gradient(
+    90deg,
+    rgba(16, 42, 32, 0.90) 0%,
+    rgba(24, 58, 45, 0.78) 52%,
+    rgba(19, 49, 38, 0.56) 100%
+  );
+}
+
+html[dir="rtl"] .hero-scrim-directional {
+  background: linear-gradient(
+    270deg,
+    rgba(16, 42, 32, 0.90) 0%,
+    rgba(24, 58, 45, 0.78) 52%,
+    rgba(19, 49, 38, 0.56) 100%
+  );
+}
+
+.hero-scrim-vertical {
+  background: linear-gradient(
+    180deg,
+    rgba(13, 35, 27, 0.50) 0%,
+    rgba(13, 35, 27, 0.16) 45%,
+    rgba(13, 35, 27, 0.72) 100%
+  );
+}
+
+.hero-grid-overlay {
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.08) 1px,
+    transparent 1px
+  );
+  background-size: 25% 100%;
+}
+
+.navbar-hero-bg {
+  background-color: transparent;
+}
+
+.navbar-scrolled-bg {
+  background-color: rgba(255, 255, 255, 0.97);
+}
+
+.infra-scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(19, 49, 38, 0.88) 0%,
+    rgba(19, 49, 38, 0.94) 55%,
+    rgba(19, 49, 38, 0.98) 100%
+  );
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F6F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E4939;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C59B57;
+}

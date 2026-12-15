@@ -1,0 +1,2005 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARDIN GHALLEH | Integrated Grain, Food Processing & Industrial Infrastructure</title>
+  <meta name="description" content="ARDIN GHALLEH is an integrated grain, food-processing, storage, logistics, and export-oriented industrial group connecting agricultural resources to industrial production.">
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Inter for English, Vazirmatn for Persian -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              green: '#1E4939',      // Deep industrial green from approved logo
+              greenDark: '#133126',  // Darker architectural green
+              greenLight: '#2B634E', // Hover accent green
+              gold: '#C59B57',       // Grain-inspired golden yellow from approved logo
+              goldLight: '#D8B478',  // Highlight gold
+              offwhite: '#F7F6F2',   // Warm architectural off-white
+              stone: '#E5E3DC',      // Natural stone grey border/surface
+              charcoal: '#1C211E',   // Deep neutral text
+              muted: '#5A635E'       // Secondary industrial slate
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'Vazirmatn', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Vazirmatn', 'sans-serif'],
+            persian: ['Vazirmatn', 'sans-serif']
+          },
+          letterSpacing: {
+            tightest: '-0.03em',
+            widest: '0.16em'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Base Typography & Direction Rules */
+    html[lang="en"] body {
+      font-family: 'Inter', sans-serif;
+    }
+    html[lang="en"] h1, html[lang="en"] h2, html[lang="en"] h3, html[lang="en"] .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    html[lang="fa"] body, html[lang="fa"] h1, html[lang="fa"] h2, html[lang="fa"] h3, html[lang="fa"] .font-display {
+      font-family: 'Vazirmatn', sans-serif;
+      letter-spacing: 0 !important;
+    }
+
+    /* Architectural Grid Lines & Subtle Transitions */
+    .img-zoom-container {
+      overflow: hidden;
+    }
+    .img-zoom-container img {
+      transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .group:hover .img-zoom-container img {
+      transform: scale(1.04);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F7F6F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1E4939;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C59B57;
+    }
+
+    /* Editable Placeholder Badge Styling */
+    .placeholder-tag {
+      font-family: 'Inter', 'Vazirmatn', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body class="bg-white text-brand-charcoal antialiased selection:bg-brand-green selection:text-white overflow-x-hidden">
+
+  <!-- =====================================================================
+       SECTION 01 — HEADER & NAVIGATION
+       Transparent over hero, transitions into solid white/light on scroll.
+       ===================================================================== -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-white/15 bg-transparent text-white">
+    <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 h-20 lg:h-[88px] flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo (Dynamic SVG matching approved brand identity) -->
+      <a href="#home" class="flex items-center gap-3 shrink-0 focus:outline-none group" aria-label="ARDIN GHALLEH Home">
+        <!-- Geometric Silo 'AG' Emblem -->
+        <svg class="h-10 lg:h-11 w-auto shrink-0 transition-transform duration-300 group-hover:scale-[1.02]" viewBox="0 0 88 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Left Silo Pillar (A) -->
+          <path id="logo-pillar-left" d="M2 0H38V5H32L40 14V124H22V104L17 99V124H0V14L8 5H2V0ZM17 24V91H23V24H17Z" fill="#FFFFFF" class="transition-colors duration-300"/>
+          <!-- Right Silo Pillar (G) -->
+          <path d="M50 0H86V5H80L88 14V63H70V24H64V101H70V71H88V124H48V14L56 5H50V0Z" fill="#C59B57"/>
+        </svg>
+
+        <!-- Wordmark -->
+        <div class="flex flex-col">
+          <span id="logo-title" class="font-display font-extrabold text-base sm:text-lg lg:text-xl tracking-tight leading-none text-white transition-colors duration-300" data-i18n="brandName">
+            ARDIN GHALLEH
+          </span>
+          <span id="logo-subtitle" class="text-[10px] lg:text-[11px] font-medium tracking-[0.2em] uppercase mt-1 text-white/80 transition-colors duration-300" data-i18n="brandTagline">
+            FOOD INDUSTRIES
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation (Centered, balanced spacing & subtle pill hover) -->
+      <nav class="hidden xl:flex items-center justify-center gap-1 2xl:gap-2 text-[13px] 2xl:text-sm font-medium" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link px-3 py-2 rounded-lg hover:bg-white/10 hover:text-brand-gold transition-all whitespace-nowrap" data-i18n="navHome">Home</a>
+        <a href="#about" class="nav-link px-3 py-2 rounded-lg hover:bg-white/10 hover:text-brand-gold transition-all whitespace-nowrap" data-i18n="navAbout">About Us</a>
+        <a href="#business" class="nav-link px-3 py-2 rounded-lg hover:bg-white/10 hover:text-brand-gold transition-all whitespace-nowrap" data-i18n="navBusiness">Business Areas</a>
+        <a href="#infrastructure" class="nav-link px-3 py-2 rounded-lg hover:bg-white/10 hover:text-brand-gold transition-all whitespace-nowrap" data-i18n="navInfra">Infrastructure</a>
+        <a href="#value-chain" class="nav-link px-3 py-2 rounded-lg hover:bg-white/10 hover:text-brand-gold transition-all whitespace-nowrap" data-i18n="navProducts">Products & Services</a>
+        <a href="#news" class="nav-link px-3 py-2 rounded-lg hover:bg-white/10 hover:text-brand-gold transition-all whitespace-nowrap" data-i18n="navNews">News & Insights</a>
+        <a href="#contact" class="nav-link px-3 py-2 rounded-lg hover:bg-white/10 hover:text-brand-gold transition-all whitespace-nowrap" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <!-- Right Controls: Language Switcher & Contact CTA -->
+      <div class="hidden md:flex items-center gap-3 shrink-0">
+        <button id="lang-toggle" onclick="toggleLanguage()" class="px-3.5 py-2 rounded-lg text-xs font-semibold tracking-wider border border-current/25 hover:border-brand-gold hover:text-brand-gold transition-all flex items-center gap-2 cursor-pointer whitespace-nowrap" aria-label="Switch Language">
+          <svg class="w-4 h-4 text-brand-gold shrink-0" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="lang-label">فارسی / EN</span>
+        </button>
+
+        <a href="#contact" class="bg-brand-gold hover:bg-brand-goldLight text-brand-greenDark font-semibold text-xs lg:text-sm px-5 py-2.5 rounded-lg transition-all inline-flex items-center gap-2 whitespace-nowrap shadow-xs">
+          <span data-i18n="ctaContact">Contact Us</span>
+          <svg class="w-4 h-4 rtl:rotate-180 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <div class="flex items-center gap-2.5 xl:hidden shrink-0">
+        <button onclick="toggleLanguage()" class="md:hidden px-3 py-2 rounded-lg text-xs font-semibold border border-current/30 text-current hover:border-brand-gold transition-colors">
+          <span id="lang-label-mobile">فارسی</span>
+        </button>
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="p-2.5 rounded-lg border border-current/25 hover:border-brand-gold focus:outline-none transition-colors" aria-label="Open Navigation Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white text-brand-charcoal border-b border-brand-stone shadow-xl rounded-b-2xl mx-3 mt-1 overflow-hidden">
+      <nav class="max-w-[1440px] mx-auto px-5 py-5 flex flex-col gap-1 text-sm font-medium">
+        <a href="#home" onclick="closeMobileMenu()" class="px-4 py-3 rounded-lg hover:bg-brand-offwhite hover:text-brand-green transition-colors" data-i18n="navHome">Home</a>
+        <a href="#about" onclick="closeMobileMenu()" class="px-4 py-3 rounded-lg hover:bg-brand-offwhite hover:text-brand-green transition-colors" data-i18n="navAbout">About Us</a>
+        <a href="#business" onclick="closeMobileMenu()" class="px-4 py-3 rounded-lg hover:bg-brand-offwhite hover:text-brand-green transition-colors" data-i18n="navBusiness">Business Areas</a>
+        <a href="#infrastructure" onclick="closeMobileMenu()" class="px-4 py-3 rounded-lg hover:bg-brand-offwhite hover:text-brand-green transition-colors" data-i18n="navInfra">Infrastructure</a>
+        <a href="#value-chain" onclick="closeMobileMenu()" class="px-4 py-3 rounded-lg hover:bg-brand-offwhite hover:text-brand-green transition-colors" data-i18n="navProducts">Products & Services</a>
+        <a href="#news" onclick="closeMobileMenu()" class="px-4 py-3 rounded-lg hover:bg-brand-offwhite hover:text-brand-green transition-colors" data-i18n="navNews">News & Insights</a>
+        <a href="#contact" onclick="closeMobileMenu()" class="px-4 py-3 rounded-lg hover:bg-brand-offwhite hover:text-brand-green transition-colors" data-i18n="navContact">Contact</a>
+        <div class="pt-3 mt-2 border-t border-brand-stone/70">
+          <a href="#contact" onclick="closeMobileMenu()" class="w-full bg-brand-green hover:bg-brand-greenDark text-white font-semibold py-3.5 px-5 rounded-xl flex items-center justify-center gap-2 transition-colors">
+            <span data-i18n="ctaContact">Contact Us</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         SECTION 02 — HERO / BRAND STATEMENT
+         Full-width cinematic industrial silo complex with dark green overlay.
+         ===================================================================== -->
+    <section id="home" class="relative min-h-[92vh] lg:min-h-screen flex items-center bg-brand-greenDark text-white pt-24 pb-16 overflow-hidden">
+      <!-- Industrial Grain Silo Complex Photography -->
+      <div class="absolute inset-0 z-0">
+        <img 
+          src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2200&q=85" 
+          alt="Large-scale industrial grain storage silos and logistics infrastructure" 
+          class="w-full h-full object-cover object-center scale-[1.01]"
+        />
+        <!-- Architectural Deep Green Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-r from-[#133126]/95 via-[#1E4939]/82 to-[#133126]/55 rtl:bg-gradient-to-l"></div>
+        <div class="absolute inset-0 bg-black/20"></div>
+      </div>
+
+      <!-- Subtle Architectural Grid Overlay -->
+      <div class="absolute inset-0 z-0 pointer-events-none opacity-15" style="background-image: linear-gradient(to right, rgba(255,255,255,0.2) 1px, transparent 1px); background-size: 25% 100%;"></div>
+
+      <div class="relative z-10 max-w-[1440px] mx-auto px-6 lg:px-12 w-full">
+        <div class="max-w-3xl">
+          <!-- Eyebrow Metadata -->
+          <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 mb-8">
+            <span class="w-2 h-2 rounded-full bg-brand-gold"></span>
+            <span class="text-xs font-semibold uppercase tracking-widest text-brand-goldLight" data-i18n="heroEyebrow">
+              Integrated Industrial Group
+            </span>
+          </div>
+
+          <!-- Primary Headline -->
+          <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[64px] leading-[1.08] tracking-tight text-white mb-6" data-i18n="heroTitle">
+            Connecting Grain, Industry and Tomorrow.
+          </h1>
+
+          <!-- Supporting Copy -->
+          <p class="text-lg sm:text-xl text-white/85 font-light leading-relaxed max-w-2xl mb-10" data-i18n="heroSubtitle">
+            An integrated industrial ecosystem bringing together grain storage, processing, food manufacturing and logistics through modern infrastructure and operational expertise.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-4">
+            <a href="#business" class="bg-brand-gold hover:bg-brand-goldLight text-brand-greenDark font-semibold text-sm sm:text-base px-8 py-4 rounded-xl transition-all inline-flex items-center gap-3 shadow-sm">
+              <span data-i18n="heroCtaPrimary">Explore Our Business</span>
+              <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+
+            <a href="#contact" class="bg-transparent hover:bg-white/10 text-white border border-white/40 hover:border-white font-medium text-sm sm:text-base px-8 py-4 rounded-xl transition-all inline-flex items-center gap-3">
+              <span data-i18n="heroCtaSecondary">Contact Us</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bottom Architectural Bar -->
+        <div class="mt-16 lg:mt-24 pt-8 border-t border-white/20 grid grid-cols-2 md:grid-cols-4 gap-6 text-xs sm:text-sm text-white/80">
+          <div class="flex items-center gap-3">
+            <span class="text-brand-gold font-bold">01</span>
+            <span data-i18n="heroPillar1">Industrial Silos & Storage</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-brand-gold font-bold">02</span>
+            <span data-i18n="heroPillar2">Flour Milling & Processing</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-brand-gold font-bold">03</span>
+            <span data-i18n="heroPillar3">Food Manufacturing</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-brand-gold font-bold">04</span>
+            <span data-i18n="heroPillar4">Export Terminals & Logistics</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03 — INTRODUCTION / ABOUT THE GROUP
+         Two-column editorial layout + 4 geometric capability categories.
+         ===================================================================== -->
+    <section id="about" class="py-20 lg:py-32 bg-white border-b border-brand-stone">
+      <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+        
+        <!-- Two-Column Asymmetric Editorial Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          <!-- Left Column: Narrative -->
+          <div class="lg:col-span-6">
+            <div class="flex items-center gap-3 mb-5">
+              <span class="w-8 h-[2px] bg-brand-gold"></span>
+              <span class="text-xs font-bold uppercase tracking-widest text-brand-green" data-i18n="aboutLabel">
+                Corporate Overview
+              </span>
+            </div>
+
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[44px] leading-[1.15] tracking-tight text-brand-charcoal mb-6" data-i18n="aboutTitle">
+              Building an Integrated Future for the Grain & Food Industry
+            </h2>
+
+            <p class="text-base sm:text-lg text-brand-muted leading-relaxed mb-5" data-i18n="aboutDesc1">
+              ARDIN GHALLEH operates as an integrated industrial group bridging agricultural grain sourcing with large-scale storage, precision milling, downstream food manufacturing, and multi-modal logistics.
+            </p>
+
+            <p class="text-base text-brand-muted leading-relaxed mb-8" data-i18n="aboutDesc2">
+              Anchored by high-capacity industrial silo infrastructure and automated material handling systems, the group provides reliable supply chain continuity for domestic food industries and international export markets.
+            </p>
+
+            <a href="#profile" class="inline-flex items-center gap-3 bg-brand-green hover:bg-brand-greenDark text-white font-semibold text-sm px-7 py-4 rounded-xl transition-colors">
+              <span data-i18n="aboutCta">About Us & Corporate Profile</span>
+              <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Right Column: Architectural Silo / Facility Photography -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-2xl overflow-hidden border border-brand-stone shadow-xs">
+              <div class="img-zoom-container bg-brand-offwhite">
+                <img 
+                  src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1400&q=85" 
+                  alt="Industrial grain storage towers and architectural steel infrastructure" 
+                  loading="lazy"
+                  class="w-full h-[380px] sm:h-[460px] object-cover"
+                />
+              </div>
+              <!-- Architectural Caption Accent -->
+              <div class="bg-brand-offwhite border-t border-brand-stone px-6 py-4 flex items-center justify-between text-xs text-brand-muted">
+                <span class="font-medium uppercase tracking-wider text-brand-green" data-i18n="aboutImgCaption">
+                  Integrated Grain Storage & Handling Infrastructure
+                </span>
+                <span class="font-mono text-brand-gold font-semibold">ARDIN GHALLEH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Four Compact Capability Categories with Refined Geometric Line Icons -->
+        <div class="mt-20 pt-14 border-t border-brand-stone grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+          
+          <!-- 1. Grain Storage -->
+          <div class="group p-6 rounded-xl bg-brand-offwhite/60 hover:bg-brand-offwhite border border-brand-stone/80 transition-colors">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center bg-brand-green text-brand-gold mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path d="M4 21V7l4-4 4 4v14M12 21V7l4-4 4 4v14M2 21h20M6 10h4M6 14h4M14 10h4M14 14h4"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-lg text-brand-charcoal mb-2" data-i18n="cap1Title">
+              Grain Storage
+            </h3>
+            <p class="text-sm text-brand-muted leading-relaxed" data-i18n="cap1Desc">
+              High-capacity industrial silos with automated aeration, temperature monitoring, and preservation systems.
+            </p>
+          </div>
+
+          <!-- 2. Grain Processing -->
+          <div class="group p-6 rounded-xl bg-brand-offwhite/60 hover:bg-brand-offwhite border border-brand-stone/80 transition-colors">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center bg-brand-green text-brand-gold mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-lg text-brand-charcoal mb-2" data-i18n="cap2Title">
+              Grain Processing
+            </h3>
+            <p class="text-sm text-brand-muted leading-relaxed" data-i18n="cap2Desc">
+              Modern flour milling and grain transformation engineered for consistent industrial specifications.
+            </p>
+          </div>
+
+          <!-- 3. Food Manufacturing -->
+          <div class="group p-6 rounded-xl bg-brand-offwhite/60 hover:bg-brand-offwhite border border-brand-stone/80 transition-colors">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center bg-brand-green text-brand-gold mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path d="M2 20h20M4 20V8l6 4V8l6 4V4h4v16"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-lg text-brand-charcoal mb-2" data-i18n="cap3Title">
+              Food Manufacturing
+            </h3>
+            <p class="text-sm text-brand-muted leading-relaxed" data-i18n="cap3Desc">
+              Automated production lines for pasta, confectionery, and chocolate products built for scale.
+            </p>
+          </div>
+
+          <!-- 4. Industrial Logistics -->
+          <div class="group p-6 rounded-xl bg-brand-offwhite/60 hover:bg-brand-offwhite border border-brand-stone/80 transition-colors">
+            <div class="w-12 h-12 rounded-xl flex items-center justify-center bg-brand-green text-brand-gold mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                <path d="M3 6h13v10H3zM16 10h4l2 3v3h-6z"/>
+                <circle cx="7.5" cy="18.5" r="2.5"/>
+                <circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-lg text-brand-charcoal mb-2" data-i18n="cap4Title">
+              Industrial Logistics
+            </h3>
+            <p class="text-sm text-brand-muted leading-relaxed" data-i18n="cap4Desc">
+              Cold storage, export terminals, and integrated road and rail freight transport infrastructure.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04 — BUSINESS AREAS
+         Asymmetric editorial grid; Grain Storage & Silos emphasized as core.
+         ===================================================================== -->
+    <section id="business" class="py-20 lg:py-32 bg-brand-offwhite border-b border-brand-stone">
+      <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+        
+        <!-- Section Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-6">
+          <div class="max-w-2xl">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-8 h-[2px] bg-brand-gold"></span>
+              <span class="text-xs font-bold uppercase tracking-widest text-brand-green" data-i18n="bizLabel">
+                Core Divisions
+              </span>
+            </div>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[44px] leading-[1.15] tracking-tight text-brand-charcoal" data-i18n="bizTitle">
+              Integrated Business Ecosystem
+            </h2>
+          </div>
+          <p class="text-base text-brand-muted max-w-md leading-relaxed" data-i18n="bizIntro">
+            Six synergistic industrial divisions operating under unified quality governance and logistical coordination.
+          </p>
+        </div>
+
+        <!-- Asymmetric Editorial Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8">
+          
+          <!-- 01. Grain Storage & Silos (FEATURED PRIMARY FOCUS - 7 Columns on Desktop) -->
+          <article class="group lg:col-span-7 bg-white border border-brand-stone rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs">
+            <div>
+              <div class="relative img-zoom-container h-[300px] sm:h-[380px] bg-brand-greenDark">
+                <img 
+                  src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1400&q=85" 
+                  alt="Industrial grain storage silos and loading facility" 
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+                <div class="absolute top-5 start-5 bg-brand-green text-white px-4 py-1.5 rounded-lg text-xs font-semibold uppercase tracking-wider border-s-4 border-brand-gold" data-i18n="bizPrimaryBadge">
+                  Primary Core Division
+                </div>
+              </div>
+              <div class="p-8 lg:p-10">
+                <div class="flex items-center justify-between text-xs font-mono text-brand-gold font-semibold mb-3">
+                  <span>DIVISION 01</span>
+                  <span data-i18n="biz1Tag">STORAGE INFRASTRUCTURE</span>
+                </div>
+                <h3 class="font-display font-bold text-2xl sm:text-3xl text-brand-charcoal mb-4 group-hover:text-brand-green transition-colors" data-i18n="biz1Title">
+                  Grain Storage & Industrial Silos
+                </h3>
+                <p class="text-brand-muted text-base leading-relaxed mb-6" data-i18n="biz1Desc">
+                  Our foundational business division dedicated to large-scale grain reception, cleaning, drying, and long-term preservation in engineered steel and concrete silo complexes equipped with automated material handling.
+                </p>
+              </div>
+            </div>
+            <div class="px-8 lg:px-10 pb-8 pt-4 border-t border-brand-stone/60 flex items-center justify-between">
+              <button onclick="openDivisionModal('silos')" class="inline-flex items-center gap-2.5 text-sm font-bold text-brand-green group-hover:text-brand-gold transition-colors cursor-pointer">
+                <span data-i18n="exploreMore">Explore More</span>
+                <svg class="w-4 h-4 rtl:rotate-180 transition-transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </button>
+              <span class="text-xs text-brand-muted font-medium" data-i18n="biz1Meta">Automated Handling & Aeration</span>
+            </div>
+          </article>
+
+          <!-- 02. Grain Processing & Flour Milling (5 Columns on Desktop) -->
+          <article class="group lg:col-span-5 bg-white border border-brand-stone rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs">
+            <div>
+              <div class="relative img-zoom-container h-[300px] sm:h-[380px] bg-brand-charcoal">
+                <img 
+                  src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=85" 
+                  alt="Automated industrial grain milling and processing machinery" 
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-8">
+                <div class="flex items-center justify-between text-xs font-mono text-brand-gold font-semibold mb-3">
+                  <span>DIVISION 02</span>
+                  <span data-i18n="biz2Tag">MILLING & TRANSFORMATION</span>
+                </div>
+                <h3 class="font-display font-bold text-2xl text-brand-charcoal mb-3 group-hover:text-brand-green transition-colors" data-i18n="biz2Title">
+                  Grain Processing & Flour Milling
+                </h3>
+                <p class="text-brand-muted text-sm sm:text-base leading-relaxed" data-i18n="biz2Desc">
+                  Precision roller-milling and grain conditioning facilities producing standardized industrial flours and semolina tailored to commercial bakeries and food manufacturers.
+                </p>
+              </div>
+            </div>
+            <div class="px-8 pb-8 pt-4 border-t border-brand-stone/60">
+              <button onclick="openDivisionModal('milling')" class="inline-flex items-center gap-2.5 text-sm font-bold text-brand-green group-hover:text-brand-gold transition-colors cursor-pointer">
+                <span data-i18n="exploreMore">Explore More</span>
+                <svg class="w-4 h-4 rtl:rotate-180 transition-transform group-hover:translate-x-1 rtl:group-hover:-translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 03. Food Manufacturing (4 Columns) -->
+          <article class="group lg:col-span-4 bg-white border border-brand-stone rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs">
+            <div>
+              <div class="img-zoom-container h-60 bg-brand-charcoal">
+                <img 
+                  src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?auto=format&fit=crop&w=1000&q=85" 
+                  alt="Industrial food manufacturing production line for pasta and confectionery" 
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-7">
+                <div class="text-xs font-mono text-brand-gold font-semibold mb-2">DIVISION 03</div>
+                <h3 class="font-display font-bold text-xl text-brand-charcoal mb-3 group-hover:text-brand-green transition-colors" data-i18n="biz3Title">
+                  Food Manufacturing
+                </h3>
+                <p class="text-brand-muted text-sm leading-relaxed" data-i18n="biz3Desc">
+                  Vertically integrated production of pasta, confectionery, and chocolate products utilizing direct flour and ingredient supply from our processing plants.
+                </p>
+              </div>
+            </div>
+            <div class="px-7 pb-7 pt-4 border-t border-brand-stone/60">
+              <button onclick="openDivisionModal('manufacturing')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-green group-hover:text-brand-gold transition-colors cursor-pointer">
+                <span data-i18n="exploreMore">Explore More</span>
+                <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 04. Cold Storage & Warehousing (4 Columns) -->
+          <article class="group lg:col-span-4 bg-white border border-brand-stone rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs">
+            <div>
+              <div class="img-zoom-container h-60 bg-brand-charcoal">
+                <img 
+                  src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1000&q=85" 
+                  alt="Industrial warehousing and temperature-controlled cold storage facility" 
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-7">
+                <div class="text-xs font-mono text-brand-gold font-semibold mb-2">DIVISION 04</div>
+                <h3 class="font-display font-bold text-xl text-brand-charcoal mb-3 group-hover:text-brand-green transition-colors" data-i18n="biz4Title">
+                  Cold Storage & Warehousing
+                </h3>
+                <p class="text-brand-muted text-sm leading-relaxed" data-i18n="biz4Desc">
+                  Multi-temperature industrial cold storage complexes and high-bay dry warehousing designed for sensitive food ingredients and finished goods preservation.
+                </p>
+              </div>
+            </div>
+            <div class="px-7 pb-7 pt-4 border-t border-brand-stone/60">
+              <button onclick="openDivisionModal('coldstorage')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-green group-hover:text-brand-gold transition-colors cursor-pointer">
+                <span data-i18n="exploreMore">Explore More</span>
+                <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 05. Export Terminals (4 Columns) -->
+          <article class="group lg:col-span-4 bg-white border border-brand-stone rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs">
+            <div>
+              <div class="img-zoom-container h-60 bg-brand-charcoal">
+                <img 
+                  src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=1000&q=85" 
+                  alt="Bulk grain export terminal and port handling infrastructure" 
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-7">
+                <div class="text-xs font-mono text-brand-gold font-semibold mb-2">DIVISION 05</div>
+                <h3 class="font-display font-bold text-xl text-brand-charcoal mb-3 group-hover:text-brand-green transition-colors" data-i18n="biz5Title">
+                  Export Terminals & Handling
+                </h3>
+                <p class="text-brand-muted text-sm leading-relaxed" data-i18n="biz5Desc">
+                  High-throughput loading, unloading, and bulk material handling terminals facilitating regional and international grain and food trade corridors.
+                </p>
+              </div>
+            </div>
+            <div class="px-7 pb-7 pt-4 border-t border-brand-stone/60">
+              <button onclick="openDivisionModal('terminals')" class="inline-flex items-center gap-2 text-sm font-bold text-brand-green group-hover:text-brand-gold transition-colors cursor-pointer">
+                <span data-i18n="exploreMore">Explore More</span>
+                <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- 06. Transportation & Logistics (Full-width horizontal feature card) -->
+          <article class="group lg:col-span-12 bg-white border border-brand-stone rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-2xs">
+            <div class="lg:col-span-5 img-zoom-container h-64 lg:h-auto bg-brand-charcoal">
+              <img 
+                src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=1200&q=85" 
+                alt="Road and rail bulk grain freight transportation logistics" 
+                loading="lazy"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="lg:col-span-7 p-8 lg:p-10 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono text-brand-gold font-semibold mb-3">
+                  <span>DIVISION 06</span>
+                  <span data-i18n="biz6Tag">ROAD & RAIL FREIGHT NETWORK</span>
+                </div>
+                <h3 class="font-display font-bold text-2xl text-brand-charcoal mb-3 group-hover:text-brand-green transition-colors" data-i18n="biz6Title">
+                  Transportation & Industrial Logistics
+                </h3>
+                <p class="text-brand-muted text-sm sm:text-base leading-relaxed mb-6 max-w-2xl" data-i18n="biz6Desc">
+                  Coordinated bulk hopper railcars, specialized grain transport fleets, and intermodal dispatch systems connecting origin storage silos directly to processing plants, cold warehouses, and export gateways.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-brand-stone/60 flex items-center justify-between">
+                <button onclick="openDivisionModal('logistics')" class="inline-flex items-center gap-2.5 text-sm font-bold text-brand-green group-hover:text-brand-gold transition-colors cursor-pointer">
+                  <span data-i18n="exploreMore">Explore More</span>
+                  <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <span class="text-xs text-brand-muted hidden sm:inline" data-i18n="biz6Meta">Bulk Grain & Cold-Chain Distribution</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05 — INFRASTRUCTURE & CAPABILITIES
+         Full-width photographic section with editable placeholder metrics.
+         Strictly avoids fabricated numbers per Section 05 & 10 rules.
+         ===================================================================== -->
+    <section id="infrastructure" class="relative py-24 lg:py-36 bg-brand-greenDark text-white overflow-hidden">
+      <!-- Background Industrial Conveyor & Silo Facility -->
+      <div class="absolute inset-0 z-0">
+        <img 
+          src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=2200&q=85" 
+          alt="Industrial grain conveyor bridges and steel storage complex" 
+          loading="lazy"
+          class="w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-brand-greenDark/90"></div>
+      </div>
+
+      <div class="relative z-10 max-w-[1440px] mx-auto px-6 lg:px-12">
+        <div class="max-w-3xl mb-16">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-8 h-[2px] bg-brand-gold"></span>
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-gold" data-i18n="infraLabel">
+              Operational Scale
+            </span>
+          </div>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl leading-tight tracking-tight text-white mb-5" data-i18n="infraTitle">
+            Infrastructure Built for Scale.
+          </h2>
+          <p class="text-lg text-white/80 font-light leading-relaxed" data-i18n="infraSubtitle">
+            Integrated facilities and industrial capabilities supporting the movement, storage and transformation of grain.
+          </p>
+        </div>
+
+        <!-- 4 Capability Indicators with Strictly Labeled Editable Placeholders -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          
+          <!-- Metric 1 -->
+          <div class="p-8 rounded-2xl border border-white/20 bg-white/[0.04] backdrop-blur-xs">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-brand-gold/20 text-brand-goldLight text-[11px] font-mono uppercase mb-4" data-i18n="editableBadge">
+              [Editable Metric Placeholder]
+            </span>
+            <div class="font-display font-bold text-3xl sm:text-4xl text-white mb-2 tracking-tight" data-i18n="stat1Value">
+              [---,--- MT]
+            </div>
+            <div class="text-sm font-semibold text-brand-goldLight mb-1" data-i18n="stat1Label">
+              Total Grain Silo Storage Capacity
+            </div>
+            <p class="text-xs text-white/60 leading-relaxed" data-i18n="stat1Note">
+              To be populated with verified engineering capacity data.
+            </p>
+          </div>
+
+          <!-- Metric 2 -->
+          <div class="p-8 rounded-2xl border border-white/20 bg-white/[0.04] backdrop-blur-xs">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-brand-gold/20 text-brand-goldLight text-[11px] font-mono uppercase mb-4" data-i18n="editableBadge">
+              [Editable Metric Placeholder]
+            </span>
+            <div class="font-display font-bold text-3xl sm:text-4xl text-white mb-2 tracking-tight" data-i18n="stat2Value">
+              [--- MT / Day]
+            </div>
+            <div class="text-sm font-semibold text-brand-goldLight mb-1" data-i18n="stat2Label">
+              Grain Processing & Milling Throughput
+            </div>
+            <p class="text-xs text-white/60 leading-relaxed" data-i18n="stat2Note">
+              To be populated with verified daily milling capacity.
+            </p>
+          </div>
+
+          <!-- Metric 3 -->
+          <div class="p-8 rounded-2xl border border-white/20 bg-white/[0.04] backdrop-blur-xs">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-brand-gold/20 text-brand-goldLight text-[11px] font-mono uppercase mb-4" data-i18n="editableBadge">
+              [Editable Metric Placeholder]
+            </span>
+            <div class="font-display font-bold text-3xl sm:text-4xl text-white mb-2 tracking-tight" data-i18n="stat3Value">
+              [--,--- m² / MT]
+            </div>
+            <div class="text-sm font-semibold text-brand-goldLight mb-1" data-i18n="stat3Label">
+              Cold Storage & Industrial Warehousing
+            </div>
+            <p class="text-xs text-white/60 leading-relaxed" data-i18n="stat3Note">
+              To be populated with verified warehouse footprint.
+            </p>
+          </div>
+
+          <!-- Metric 4 -->
+          <div class="p-8 rounded-2xl border border-white/20 bg-white/[0.04] backdrop-blur-xs">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-brand-gold/20 text-brand-goldLight text-[11px] font-mono uppercase mb-4" data-i18n="editableBadge">
+              [Editable Metric Placeholder]
+            </span>
+            <div class="font-display font-bold text-3xl sm:text-4xl text-white mb-2 tracking-tight" data-i18n="stat4Value">
+              [-- Hubs]
+            </div>
+            <div class="text-sm font-semibold text-brand-goldLight mb-1" data-i18n="stat4Label">
+              Logistics & Export Terminal Network
+            </div>
+            <p class="text-xs text-white/60 leading-relaxed" data-i18n="stat4Note">
+              To be populated with verified facility and terminal count.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 — INDUSTRIAL VALUE CHAIN
+         Refined Swiss-inspired horizontal/vertical process architecture.
+         ===================================================================== -->
+    <section id="value-chain" class="py-20 lg:py-32 bg-white border-b border-brand-stone">
+      <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+        
+        <div class="max-w-3xl mb-16">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-8 h-[2px] bg-brand-gold"></span>
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-green" data-i18n="vcLabel">
+              End-to-End Integration
+            </span>
+          </div>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[44px] leading-tight tracking-tight text-brand-charcoal mb-4" data-i18n="vcTitle">
+            From Grain to Industry.
+          </h2>
+          <p class="text-base sm:text-lg text-brand-muted leading-relaxed" data-i18n="vcSubtitle">
+            ARDIN GHALLEH coordinates every stage of the industrial grain lifecycle—eliminating supply chain fragmentation from origin intake to international export.
+          </p>
+        </div>
+
+        <!-- 6-Stage Responsive Process Diagram -->
+        <div class="relative">
+          <!-- Desktop Connecting Horizontal Axis -->
+          <div class="hidden lg:block absolute top-11 inset-x-12 h-[1px] bg-brand-stone z-0"></div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-5 relative z-10">
+            
+            <!-- Stage 1 -->
+            <div class="bg-brand-offwhite border border-brand-stone rounded-xl p-6 flex flex-col justify-between relative group hover:border-brand-green transition-colors">
+              <div>
+                <div class="flex items-center justify-between mb-6">
+                  <div class="w-10 h-10 rounded-lg bg-brand-green text-white flex items-center justify-center font-mono text-sm font-bold">
+                    01
+                  </div>
+                  <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <path d="M12 2v20M17 5l-5 5-5-5M17 11l-5 5-5-5M17 17l-5 5-5-5"/>
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-base text-brand-charcoal mb-2" data-i18n="vc1Title">
+                  Grain Sourcing
+                </h3>
+                <p class="text-xs text-brand-muted leading-relaxed" data-i18n="vc1Desc">
+                  Quality-graded procurement, intake inspection, and bulk reception from domestic and international origins.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-brand-stone/60 text-[11px] font-mono text-brand-green font-semibold">
+                STAGE 01 →
+              </div>
+            </div>
+
+            <!-- Stage 2 -->
+            <div class="bg-brand-offwhite border border-brand-stone rounded-xl p-6 flex flex-col justify-between relative group hover:border-brand-green transition-colors">
+              <div>
+                <div class="flex items-center justify-between mb-6">
+                  <div class="w-10 h-10 rounded-lg bg-brand-green text-white flex items-center justify-center font-mono text-sm font-bold">
+                    02
+                  </div>
+                  <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <path d="M4 21V7l4-4 4 4v14M12 21V7l4-4 4 4v14M2 21h20"/>
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-base text-brand-charcoal mb-2" data-i18n="vc2Title">
+                  Storage & Silos
+                </h3>
+                <p class="text-xs text-brand-muted leading-relaxed" data-i18n="vc2Desc">
+                  Climate-monitored industrial silos preserving grain integrity and strategic reserves year-round.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-brand-stone/60 text-[11px] font-mono text-brand-green font-semibold">
+                STAGE 02 →
+              </div>
+            </div>
+
+            <!-- Stage 3 -->
+            <div class="bg-brand-offwhite border border-brand-stone rounded-xl p-6 flex flex-col justify-between relative group hover:border-brand-green transition-colors">
+              <div>
+                <div class="flex items-center justify-between mb-6">
+                  <div class="w-10 h-10 rounded-lg bg-brand-green text-white flex items-center justify-center font-mono text-sm font-bold">
+                    03
+                  </div>
+                  <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-base text-brand-charcoal mb-2" data-i18n="vc3Title">
+                  Processing
+                </h3>
+                <p class="text-xs text-brand-muted leading-relaxed" data-i18n="vc3Desc">
+                  Automated milling and separation converting raw grains into specialized industrial flours and ingredients.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-brand-stone/60 text-[11px] font-mono text-brand-green font-semibold">
+                STAGE 03 →
+              </div>
+            </div>
+
+            <!-- Stage 4 -->
+            <div class="bg-brand-offwhite border border-brand-stone rounded-xl p-6 flex flex-col justify-between relative group hover:border-brand-green transition-colors">
+              <div>
+                <div class="flex items-center justify-between mb-6">
+                  <div class="w-10 h-10 rounded-lg bg-brand-green text-white flex items-center justify-center font-mono text-sm font-bold">
+                    04
+                  </div>
+                  <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <path d="M2 20h20M4 20V8l6 4V8l6 4V4h4v16"/>
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-base text-brand-charcoal mb-2" data-i18n="vc4Title">
+                  Food Manufacturing
+                </h3>
+                <p class="text-xs text-brand-muted leading-relaxed" data-i18n="vc4Desc">
+                  High-volume industrial manufacturing of pasta, confectionery, and chocolate product lines.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-brand-stone/60 text-[11px] font-mono text-brand-green font-semibold">
+                STAGE 04 →
+              </div>
+            </div>
+
+            <!-- Stage 5 -->
+            <div class="bg-brand-offwhite border border-brand-stone rounded-xl p-6 flex flex-col justify-between relative group hover:border-brand-green transition-colors">
+              <div>
+                <div class="flex items-center justify-between mb-6">
+                  <div class="w-10 h-10 rounded-lg bg-brand-green text-white flex items-center justify-center font-mono text-sm font-bold">
+                    05
+                  </div>
+                  <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                    <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/>
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-base text-brand-charcoal mb-2" data-i18n="vc5Title">
+                  Packaging & Handling
+                </h3>
+                <p class="text-xs text-brand-muted leading-relaxed" data-i18n="vc5Desc">
+                  Bulk bagging, palletization, cold warehousing, and automated conveyor loading systems.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-brand-stone/60 text-[11px] font-mono text-brand-green font-semibold">
+                STAGE 05 →
+              </div>
+            </div>
+
+            <!-- Stage 6 -->
+            <div class="bg-brand-green text-white border border-brand-green rounded-xl p-6 flex flex-col justify-between relative">
+              <div>
+                <div class="flex items-center justify-between mb-6">
+                  <div class="w-10 h-10 rounded-lg bg-brand-gold text-brand-greenDark flex items-center justify-center font-mono text-sm font-bold">
+                    06
+                  </div>
+                  <svg class="w-6 h-6 text-brand-gold" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+                    <path d="M2 20h20M4 17l2-7h12l2 7M9 10V5h6v5"/>
+                  </svg>
+                </div>
+                <h3 class="font-display font-bold text-base text-white mb-2" data-i18n="vc6Title">
+                  Distribution & Export
+                </h3>
+                <p class="text-xs text-white/80 leading-relaxed" data-i18n="vc6Desc">
+                  Road, rail, and port terminal dispatch serving domestic industrial clients and global export markets.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-white/20 text-[11px] font-mono text-brand-goldLight font-semibold">
+                GLOBAL DELIVERY
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07 — QUALITY, TECHNOLOGY & OPERATIONAL EXCELLENCE
+         Split layout with documentary industrial imagery & 4 governance pillars.
+         ===================================================================== -->
+    <section class="py-20 lg:py-32 bg-brand-offwhite border-b border-brand-stone">
+      <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          <!-- Left: Documentary Industrial Photography -->
+          <div class="lg:col-span-6 order-2 lg:order-1">
+            <div class="img-zoom-container border border-brand-stone rounded-2xl bg-white shadow-xs">
+              <img 
+                src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1400&q=85" 
+                alt="Industrial quality control laboratory and precision grain testing instrumentation" 
+                loading="lazy"
+                class="w-full h-[420px] sm:h-[520px] object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Right: Precision in Every Stage -->
+          <div class="lg:col-span-6 order-1 lg:order-2">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-8 h-[2px] bg-brand-gold"></span>
+              <span class="text-xs font-bold uppercase tracking-widest text-brand-green" data-i18n="qualLabel">
+                Operational Standards
+              </span>
+            </div>
+
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[44px] leading-tight tracking-tight text-brand-charcoal mb-6" data-i18n="qualTitle">
+              Precision in Every Stage.
+            </h2>
+
+            <p class="text-base text-brand-muted leading-relaxed mb-10" data-i18n="qualIntro">
+              Industrial reliability is achieved through disciplined process engineering, continuous monitoring, and synchronized logistics across every facility.
+            </p>
+
+            <!-- Four Editable Capability Blocks -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              
+              <div class="p-6 rounded-xl bg-white border border-brand-stone">
+                <div class="text-xs font-mono font-bold text-brand-gold mb-2">01 / GOVERNANCE</div>
+                <h3 class="font-display font-bold text-lg text-brand-charcoal mb-2" data-i18n="qual1Title">
+                  Quality Management
+                </h3>
+                <p class="text-sm text-brand-muted leading-relaxed" data-i18n="qual1Desc">
+                  Systematic laboratory testing and traceability protocols from raw grain reception through finished product dispatch.
+                </p>
+              </div>
+
+              <div class="p-6 rounded-xl bg-white border border-brand-stone">
+                <div class="text-xs font-mono font-bold text-brand-gold mb-2">02 / ENGINEERING</div>
+                <h3 class="font-display font-bold text-lg text-brand-charcoal mb-2" data-i18n="qual2Title">
+                  Modern Industrial Infrastructure
+                </h3>
+                <p class="text-sm text-brand-muted leading-relaxed" data-i18n="qual2Desc">
+                  Automated silo monitoring, high-speed conveyors, and modern milling equipment designed for continuous operation.
+                </p>
+              </div>
+
+              <div class="p-6 rounded-xl bg-white border border-brand-stone">
+                <div class="text-xs font-mono font-bold text-brand-gold mb-2">03 / PERFORMANCE</div>
+                <h3 class="font-display font-bold text-lg text-brand-charcoal mb-2" data-i18n="qual3Title">
+                  Operational Efficiency
+                </h3>
+                <p class="text-sm text-brand-muted leading-relaxed" data-i18n="qual3Desc">
+                  Streamlined material handling and energy-conscious processing workflows minimizing transit loss and turnaround times.
+                </p>
+              </div>
+
+              <div class="p-6 rounded-xl bg-white border border-brand-stone">
+                <div class="text-xs font-mono font-bold text-brand-gold mb-2">04 / CONTINUITY</div>
+                <h3 class="font-display font-bold text-lg text-brand-charcoal mb-2" data-i18n="qual4Title">
+                  Integrated Supply Chain
+                </h3>
+                <p class="text-sm text-brand-muted leading-relaxed" data-i18n="qual4Desc">
+                  Direct coordination between storage hubs, manufacturing plants, cold warehousing, and rail/road transport corridors.
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 08 — COMPANY PROFILE / CORPORATE IDENTITY
+         Institutional credibility & downloadable corporate profile CTA.
+         ===================================================================== -->
+    <section id="profile" class="py-20 lg:py-28 bg-white border-b border-brand-stone">
+      <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+        <div class="bg-brand-green text-white rounded-2xl grid grid-cols-1 lg:grid-cols-12 overflow-hidden shadow-sm">
+          
+          <!-- Left Content -->
+          <div class="lg:col-span-7 p-8 sm:p-12 lg:p-16 flex flex-col justify-center">
+            <div class="inline-flex items-center gap-2.5 text-brand-gold text-xs font-bold uppercase tracking-widest mb-5">
+              <span class="w-2 h-2 rounded-full bg-brand-gold"></span>
+              <span data-i18n="profLabel">Corporate Profile</span>
+            </div>
+
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[42px] leading-tight text-white mb-6" data-i18n="profTitle">
+              An Integrated Group. A Connected Industry.
+            </h2>
+
+            <p class="text-base sm:text-lg text-white/85 font-light leading-relaxed mb-8 max-w-2xl" data-i18n="profDesc">
+              Explore our organizational structure, industrial infrastructure overview, business divisions, and strategic development framework in the official ARDIN GHALLEH Corporate Profile.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4">
+              <button onclick="triggerProfileDownload()" class="bg-brand-gold hover:bg-brand-goldLight text-brand-greenDark font-semibold text-sm px-7 py-4 rounded-xl transition-colors inline-flex items-center gap-3 cursor-pointer">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v3h16v-3"/>
+                </svg>
+                <span data-i18n="profCtaDownload">Download Company Profile (PDF Placeholder)</span>
+              </button>
+
+              <a href="#contact" class="border border-white/35 hover:border-white hover:bg-white/10 text-white font-medium text-sm px-7 py-4 rounded-xl transition-colors">
+                <span data-i18n="profCtaContact">Request Institutional Briefing</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Architectural Visual -->
+          <div class="lg:col-span-5 relative min-h-[300px] lg:min-h-full">
+            <img 
+              src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1100&q=85" 
+              alt="Industrial steel structure and corporate facility architecture" 
+              loading="lazy"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-brand-greenDark/30"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 09 — NEWS & INDUSTRY INSIGHTS
+         Three editorial article cards with clearly labeled editable placeholders.
+         ===================================================================== -->
+    <section id="news" class="py-20 lg:py-32 bg-brand-offwhite border-b border-brand-stone">
+      <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+        
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-14 gap-6">
+          <div>
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-8 h-[2px] bg-brand-gold"></span>
+              <span class="text-xs font-bold uppercase tracking-widest text-brand-green" data-i18n="newsLabel">
+                Editorial & Briefings
+              </span>
+            </div>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[44px] leading-tight tracking-tight text-brand-charcoal" data-i18n="newsTitle">
+              Latest News & Insights
+            </h2>
+          </div>
+          <span class="text-xs font-mono text-brand-muted bg-white border border-brand-stone rounded-lg px-3.5 py-1.5" data-i18n="newsSampleNotice">
+            [Editable Editorial Placeholders]
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Article 1 -->
+          <article class="group bg-white border border-brand-stone rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs">
+            <div>
+              <div class="img-zoom-container h-56 bg-brand-charcoal">
+                <img 
+                  src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80" 
+                  alt="Modern grain silo storage infrastructure" 
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-7">
+                <div class="flex items-center justify-between text-xs mb-3">
+                  <span class="font-bold uppercase tracking-wider text-brand-green" data-i18n="art1Cat">
+                    Industrial Infrastructure
+                  </span>
+                  <time class="text-brand-muted font-mono" data-i18n="art1Date">[YYYY-MM-DD]</time>
+                </div>
+                <h3 class="font-display font-bold text-xl text-brand-charcoal mb-3 group-hover:text-brand-green transition-colors leading-snug" data-i18n="art1Title">
+                  Modernizing High-Capacity Grain Storage & Automated Aeration Systems
+                </h3>
+                <p class="text-sm text-brand-muted leading-relaxed" data-i18n="art1Excerpt">
+                  An overview of how automated temperature telemetry and enclosed conveyor infrastructure strengthen long-term grain preservation and supply chain resilience.
+                </p>
+              </div>
+            </div>
+            <div class="px-7 pb-7 pt-4 border-t border-brand-stone/60">
+              <button onclick="openArticleModal(1)" class="inline-flex items-center gap-2 text-sm font-bold text-brand-green group-hover:text-brand-gold transition-colors cursor-pointer">
+                <span data-i18n="readMore">Read More</span>
+                <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="group bg-white border border-brand-stone rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs">
+            <div>
+              <div class="img-zoom-container h-56 bg-brand-charcoal">
+                <img 
+                  src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80" 
+                  alt="Export terminal and multimodal grain logistics" 
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-7">
+                <div class="flex items-center justify-between text-xs mb-3">
+                  <span class="font-bold uppercase tracking-wider text-brand-green" data-i18n="art2Cat">
+                    Logistics & Export
+                  </span>
+                  <time class="text-brand-muted font-mono" data-i18n="art2Date">[YYYY-MM-DD]</time>
+                </div>
+                <h3 class="font-display font-bold text-xl text-brand-charcoal mb-3 group-hover:text-brand-green transition-colors leading-snug" data-i18n="art2Title">
+                  Synchronizing Rail, Road & Export Terminal Operations for Bulk Commodities
+                </h3>
+                <p class="text-sm text-brand-muted leading-relaxed" data-i18n="art2Excerpt">
+                  Examining integrated loading/unloading infrastructure and intermodal freight scheduling to optimize bulk grain and processed food distribution.
+                </p>
+              </div>
+            </div>
+            <div class="px-7 pb-7 pt-4 border-t border-brand-stone/60">
+              <button onclick="openArticleModal(2)" class="inline-flex items-center gap-2 text-sm font-bold text-brand-green group-hover:text-brand-gold transition-colors cursor-pointer">
+                <span data-i18n="readMore">Read More</span>
+                <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="group bg-white border border-brand-stone rounded-2xl overflow-hidden flex flex-col justify-between shadow-2xs">
+            <div>
+              <div class="img-zoom-container h-56 bg-brand-charcoal">
+                <img 
+                  src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60?auto=format&fit=crop&w=900&q=80" 
+                  alt="Food manufacturing and flour milling integration" 
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <div class="p-7">
+                <div class="flex items-center justify-between text-xs mb-3">
+                  <span class="font-bold uppercase tracking-wider text-brand-green" data-i18n="art3Cat">
+                    Food Manufacturing
+                  </span>
+                  <time class="text-brand-muted font-mono" data-i18n="art3Date">[YYYY-MM-DD]</time>
+                </div>
+                <h3 class="font-display font-bold text-xl text-brand-charcoal mb-3 group-hover:text-brand-green transition-colors leading-snug" data-i18n="art3Title">
+                  Vertical Integration: Connecting Flour Milling to Pasta & Confectionery Production
+                </h3>
+                <p class="text-sm text-brand-muted leading-relaxed" data-i18n="art3Excerpt">
+                  How direct upstream milling control ensures consistent raw material specifications across downstream industrial food manufacturing lines.
+                </p>
+              </div>
+            </div>
+            <div class="px-7 pb-7 pt-4 border-t border-brand-stone/60">
+              <button onclick="openArticleModal(3)" class="inline-flex items-center gap-2 text-sm font-bold text-brand-green group-hover:text-brand-gold transition-colors cursor-pointer">
+                <span data-i18n="readMore">Read More</span>
+                <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="square" d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 10 — CONTACT / BUSINESS INQUIRIES
+         B2B contact form + non-fabricated editable contact placeholders.
+         ===================================================================== -->
+    <section id="contact" class="py-20 lg:py-32 bg-white">
+      <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+          
+          <!-- Left: B2B Contact Information Placeholders -->
+          <div class="lg:col-span-5">
+            <div class="flex items-center gap-3 mb-4">
+              <span class="w-8 h-[2px] bg-brand-gold"></span>
+              <span class="text-xs font-bold uppercase tracking-widest text-brand-green" data-i18n="contactLabel">
+                Commercial & Institutional Relations
+              </span>
+            </div>
+
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[42px] leading-tight tracking-tight text-brand-charcoal mb-5" data-i18n="contactTitle">
+              Let's Build the Next Chapter Together.
+            </h2>
+
+            <p class="text-base text-brand-muted leading-relaxed mb-10" data-i18n="contactSubtitle">
+              Connect with our commercial, logistics, and industrial divisions regarding grain storage capacity, bulk flour supply, food manufacturing partnerships, or export terminal services.
+            </p>
+
+            <!-- Contact Placeholders Card -->
+            <div class="bg-brand-offwhite border border-brand-stone rounded-2xl p-7 space-y-6">
+              
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-brand-green mb-1" data-i18n="officeLabel">
+                  Corporate Headquarters
+                </div>
+                <p class="text-sm text-brand-charcoal font-medium" data-i18n="officePlaceholder">
+                  [Editable Office Address Placeholder — Street, Industrial Zone / District, City, Country]
+                </p>
+              </div>
+
+              <div class="pt-5 border-t border-brand-stone/80">
+                <div class="text-xs font-bold uppercase tracking-wider text-brand-green mb-1" data-i18n="phoneLabel">
+                  Telephone & Commercial Desk
+                </div>
+                <p class="text-sm font-mono text-brand-charcoal" dir="ltr" data-i18n="phonePlaceholder">
+                  [+00 (00) 0000-0000 — Editable Phone Placeholder]
+                </p>
+              </div>
+
+              <div class="pt-5 border-t border-brand-stone/80">
+                <div class="text-xs font-bold uppercase tracking-wider text-brand-green mb-1" data-i18n="emailLabel">
+                  Official Corporate Email
+                </div>
+                <p class="text-sm font-mono text-brand-charcoal" dir="ltr" data-i18n="emailPlaceholder">
+                  [info@ardinghalleh-placeholder.com]
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Right: Structured B2B Inquiry Form -->
+          <div class="lg:col-span-7">
+            <form id="b2b-contact-form" onsubmit="handleContactSubmit(event)" class="bg-brand-offwhite border border-brand-stone rounded-2xl p-8 sm:p-10 lg:p-12">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+                
+                <div>
+                  <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2" data-i18n="formNameLabel">
+                    Full Name *
+                  </label>
+                  <input type="text" id="fullName" required class="w-full bg-white border border-brand-stone rounded-xl px-4 py-3.5 text-sm text-brand-charcoal focus:outline-none focus:border-brand-green" placeholder="e.g. Reza Karimi / Alex Mercer">
+                </div>
+
+                <div>
+                  <label for="companyName" class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2" data-i18n="formCompanyLabel">
+                    Company / Organization *
+                  </label>
+                  <input type="text" id="companyName" required class="w-full bg-white border border-brand-stone rounded-xl px-4 py-3.5 text-sm text-brand-charcoal focus:outline-none focus:border-brand-green" placeholder="Organization Name">
+                </div>
+
+                <div>
+                  <label for="emailInput" class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2" data-i18n="formEmailLabel">
+                    Corporate Email *
+                  </label>
+                  <input type="email" id="emailInput" required class="w-full bg-white border border-brand-stone rounded-xl px-4 py-3.5 text-sm text-brand-charcoal focus:outline-none focus:border-brand-green" placeholder="name@company.com">
+                </div>
+
+                <div>
+                  <label for="phoneInput" class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2" data-i18n="formPhoneLabel">
+                    Phone Number
+                  </label>
+                  <input type="tel" id="phoneInput" class="w-full bg-white border border-brand-stone rounded-xl px-4 py-3.5 text-sm text-brand-charcoal focus:outline-none focus:border-brand-green" placeholder="+00 000 000 0000">
+                </div>
+
+              </div>
+
+              <div class="mb-6">
+                <label for="inquiryCategory" class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2" data-i18n="formCategoryLabel">
+                  Business Inquiry Category *
+                </label>
+                <select id="inquiryCategory" required class="w-full bg-white border border-brand-stone rounded-xl px-4 py-3.5 text-sm text-brand-charcoal focus:outline-none focus:border-brand-green">
+                  <option value="silos" data-i18n="optSilos">Grain Storage & Industrial Silos</option>
+                  <option value="milling" data-i18n="optMilling">Grain Processing & Flour Milling</option>
+                  <option value="manufacturing" data-i18n="optManufacturing">Food Manufacturing (Pasta, Confectionery, Chocolate)</option>
+                  <option value="coldstorage" data-i18n="optCold">Cold Storage & Industrial Warehousing</option>
+                  <option value="export" data-i18n="optExport">Export Terminals & Bulk Handling</option>
+                  <option value="logistics" data-i18n="optLogistics">Road & Rail Transportation & Logistics</option>
+                  <option value="corporate" data-i18n="optCorporate">Corporate & Institutional Partnerships</option>
+                </select>
+              </div>
+
+              <div class="mb-8">
+                <label for="messageInput" class="block text-xs font-bold uppercase tracking-wider text-brand-charcoal mb-2" data-i18n="formMessageLabel">
+                  Project / Inquiry Details *
+                </label>
+                <textarea id="messageInput" rows="4" required class="w-full bg-white border border-brand-stone rounded-xl px-4 py-3.5 text-sm text-brand-charcoal focus:outline-none focus:border-brand-green" placeholder="Specify volume requirements, timeline, or partnership scope..."></textarea>
+              </div>
+
+              <button type="submit" class="w-full sm:w-auto bg-brand-green hover:bg-brand-greenDark text-white font-semibold text-sm px-10 py-4 rounded-xl transition-colors inline-flex items-center justify-center gap-3 cursor-pointer">
+                <span data-i18n="formSubmit">Submit Business Inquiry</span>
+                <svg class="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </button>
+
+              <!-- Form Confirmation Banner (No alert() used) -->
+              <div id="form-feedback" class="hidden mt-6 p-4 rounded-xl bg-brand-green/10 border-s-4 border-brand-green text-sm text-brand-greenDark font-medium" data-i18n="formSuccess">
+                Thank you. Your inquiry has been logged for review by the ARDIN GHALLEH commercial desk.
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       SECTION 11 — FOOTER
+       Deep industrial green background matching brand identity.
+       ===================================================================== -->
+  <footer class="bg-brand-greenDark text-white pt-20 pb-12 border-t border-white/10">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-12">
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-white/15">
+        
+        <!-- Brand Column -->
+        <div class="lg:col-span-4">
+          <a href="#home" class="inline-flex items-center gap-3.5 mb-6">
+            <svg class="h-11 w-auto shrink-0" viewBox="0 0 88 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M2 0H38V5H32L40 14V124H22V104L17 99V124H0V14L8 5H2V0ZM17 24V91H23V24H17Z" fill="#FFFFFF"/>
+              <path d="M50 0H86V5H80L88 14V63H70V24H64V101H70V71H88V124H48V14L56 5H50V0Z" fill="#C59B57"/>
+            </svg>
+            <div class="flex flex-col">
+              <span class="font-display font-extrabold text-xl tracking-tight leading-none text-white" data-i18n="brandName">
+                ARDIN GHALLEH
+              </span>
+              <span class="text-[11px] font-medium tracking-[0.22em] uppercase mt-1 text-white/75" data-i18n="brandTagline">
+                FOOD INDUSTRIES
+              </span>
+            </div>
+          </a>
+
+          <p class="text-sm text-white/75 leading-relaxed max-w-sm mb-6" data-i18n="footerDesc">
+            An integrated grain, food-processing, industrial silo storage, cold warehousing, and export logistics group built for long-term industrial reliability.
+          </p>
+
+          <!-- Language Selector in Footer -->
+          <button onclick="toggleLanguage()" class="px-4 py-2 rounded-lg text-xs font-semibold tracking-wider border border-white/25 hover:border-brand-gold hover:text-brand-gold transition-colors inline-flex items-center gap-2 cursor-pointer">
+            <span data-i18n="footerLangSwitch">Switch Language: فارسی / EN</span>
+          </button>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div class="lg:col-span-2">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-brand-gold mb-5" data-i18n="footerNavTitle">
+            Navigation
+          </h4>
+          <ul class="space-y-3 text-sm text-white/80">
+            <li><a href="#home" class="hover:text-brand-gold transition-colors" data-i18n="navHome">Home</a></li>
+            <li><a href="#about" class="hover:text-brand-gold transition-colors" data-i18n="navAbout">About Us</a></li>
+            <li><a href="#business" class="hover:text-brand-gold transition-colors" data-i18n="navBusiness">Business Areas</a></li>
+            <li><a href="#infrastructure" class="hover:text-brand-gold transition-colors" data-i18n="navInfra">Infrastructure</a></li>
+            <li><a href="#value-chain" class="hover:text-brand-gold transition-colors" data-i18n="navProducts">Products & Services</a></li>
+            <li><a href="#news" class="hover:text-brand-gold transition-colors" data-i18n="navNews">News & Insights</a></li>
+            <li><a href="#contact" class="hover:text-brand-gold transition-colors" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Business Divisions -->
+        <div class="lg:col-span-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-brand-gold mb-5" data-i18n="footerDivTitle">
+            Business Divisions
+          </h4>
+          <ul class="space-y-3 text-sm text-white/80">
+            <li><a href="#business" class="hover:text-brand-gold transition-colors" data-i18n="biz1Title">Grain Storage & Industrial Silos</a></li>
+            <li><a href="#business" class="hover:text-brand-gold transition-colors" data-i18n="biz2Title">Grain Processing & Flour Milling</a></li>
+            <li><a href="#business" class="hover:text-brand-gold transition-colors" data-i18n="biz3Title">Food Manufacturing</a></li>
+            <li><a href="#business" class="hover:text-brand-gold transition-colors" data-i18n="biz4Title">Cold Storage & Warehousing</a></li>
+            <li><a href="#business" class="hover:text-brand-gold transition-colors" data-i18n="biz5Title">Export Terminals & Handling</a></li>
+            <li><a href="#business" class="hover:text-brand-gold transition-colors" data-i18n="biz6Title">Transportation & Industrial Logistics</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Placeholders & Social -->
+        <div class="lg:col-span-3">
+          <h4 class="text-xs font-bold uppercase tracking-widest text-brand-gold mb-5" data-i18n="footerContactTitle">
+            Corporate Contact
+          </h4>
+          <div class="space-y-3 text-sm text-white/80 mb-6">
+            <p data-i18n="officePlaceholder">[Editable Office Address Placeholder]</p>
+            <p class="font-mono text-xs" dir="ltr" data-i18n="phonePlaceholder">[+00 (00) 0000-0000]</p>
+            <p class="font-mono text-xs" dir="ltr" data-i18n="emailPlaceholder">[info@ardinghalleh-placeholder.com]</p>
+          </div>
+
+          <!-- Minimal Corporate Social Links -->
+          <div class="flex items-center gap-3">
+            <a href="#contact" aria-label="LinkedIn" class="w-9 h-9 rounded-lg border border-white/25 hover:border-brand-gold hover:text-brand-gold flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="#contact" aria-label="X / Corporate Updates" class="w-9 h-9 rounded-lg border border-white/25 hover:border-brand-gold hover:text-brand-gold flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+        <p data-i18n="copyright">
+          © 2026 ARDIN GHALLEH Food Industries Group. All rights reserved.
+        </p>
+        <p data-i18n="footerNote">
+          Integrated Grain, Food Processing & Industrial Infrastructure
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       CUSTOM MODAL DIALOG (For Division Details, Articles & Profile Notice)
+       ===================================================================== -->
+  <div id="editorial-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-xs p-4 sm:p-6" role="dialog" aria-modal="true">
+    <div class="bg-white border border-brand-stone rounded-2xl max-w-2xl w-full p-8 sm:p-10 relative shadow-2xl">
+      <button onclick="closeModal()" class="absolute top-6 end-6 w-10 h-10 rounded-xl border border-brand-stone hover:border-brand-green flex items-center justify-center text-brand-charcoal cursor-pointer transition-colors" aria-label="Close modal">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+      <div id="modal-eyebrow" class="text-xs font-mono font-bold uppercase tracking-widest text-brand-gold mb-2"></div>
+      <h3 id="modal-title" class="font-display font-bold text-2xl sm:text-3xl text-brand-charcoal mb-4"></h3>
+      <div id="modal-body" class="text-sm sm:text-base text-brand-muted leading-relaxed space-y-4 mb-8"></div>
+      <div class="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-brand-stone">
+        <a href="#contact" onclick="closeModal()" class="bg-brand-green hover:bg-brand-greenDark text-white font-semibold text-sm px-6 py-3 rounded-xl transition-colors" data-i18n="modalCta">
+          Inquire About This Division
+        </a>
+        <button onclick="closeModal()" class="text-sm font-medium text-brand-muted hover:text-brand-charcoal cursor-pointer" data-i18n="modalClose">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       BILINGUAL CONTENT ENGINE & INTERACTION SCRIPTS
+       ===================================================================== -->
+  <script>
+    let currentLang = 'en';
+
+    // Comprehensive Bilingual Dictionary (Native English LTR & Native Persian RTL)
+    const i18n = {
+      en: {
+        brandName: "ARDIN GHALLEH",
+        brandTagline: "FOOD INDUSTRIES",
+        navHome: "Home",
+        navAbout: "About Us",
+        navBusiness: "Business Areas",
+        navInfra: "Infrastructure",
+        navProducts: "Products & Services",
+        navNews: "News & Insights",
+        navContact: "Contact",
+        ctaContact: "Contact Us",
+
+        heroEyebrow: "Integrated Industrial Group",
+        heroTitle: "Connecting Grain, Industry and Tomorrow.",
+        heroSubtitle: "An integrated industrial ecosystem bringing together grain storage, processing, food manufacturing and logistics through modern infrastructure and operational expertise.",
+        heroCtaPrimary: "Explore Our Business",
+        heroCtaSecondary: "Contact Us",
+        heroPillar1: "Industrial Silos & Storage",
+        heroPillar2: "Flour Milling & Processing",
+        heroPillar3: "Food Manufacturing",
+        heroPillar4: "Export Terminals & Logistics",
+
+        aboutLabel: "Corporate Overview",
+        aboutTitle: "Building an Integrated Future for the Grain & Food Industry",
+        aboutDesc1: "ARDIN GHALLEH operates as an integrated industrial group bridging agricultural grain sourcing with large-scale storage, precision milling, downstream food manufacturing, and multi-modal logistics.",
+        aboutDesc2: "Anchored by high-capacity industrial silo infrastructure and automated material handling systems, the group provides reliable supply chain continuity for domestic food industries and international export markets.",
+        aboutCta: "About Us & Corporate Profile",
+        aboutImgCaption: "Integrated Grain Storage & Handling Infrastructure",
+
+        cap1Title: "Grain Storage",
+        cap1Desc: "High-capacity industrial silos with automated aeration, temperature monitoring, and preservation systems.",
+        cap2Title: "Grain Processing",
+        cap2Desc: "Modern flour milling and grain transformation engineered for consistent industrial specifications.",
+        cap3Title: "Food Manufacturing",
+        cap3Desc: "Automated production lines for pasta, confectionery, and chocolate products built for scale.",
+        cap4Title: "Industrial Logistics",
+        cap4Desc: "Cold storage, export terminals, and integrated road and rail freight transport infrastructure.",
+
+        bizLabel: "Core Divisions",
+        bizTitle: "Integrated Business Ecosystem",
+        bizIntro: "Six synergistic industrial divisions operating under unified quality governance and logistical coordination.",
+        bizPrimaryBadge: "Primary Core Division",
+        biz1Tag: "STORAGE INFRASTRUCTURE",
+        biz1Title: "Grain Storage & Industrial Silos",
+        biz1Desc: "Our foundational business division dedicated to large-scale grain reception, cleaning, drying, and long-term preservation in engineered steel and concrete silo complexes equipped with automated material handling.",
+        biz1Meta: "Automated Handling & Aeration",
+        biz2Tag: "MILLING & TRANSFORMATION",
+        biz2Title: "Grain Processing & Flour Milling",
+        biz2Desc: "Precision roller-milling and grain conditioning facilities producing standardized industrial flours and semolina tailored to commercial bakeries and food manufacturers.",
+        biz3Title: "Food Manufacturing",
+        biz3Desc: "Vertically integrated production of pasta, confectionery, and chocolate products utilizing direct flour and ingredient supply from our processing plants.",
+        biz4Title: "Cold Storage & Warehousing",
+        biz4Desc: "Multi-temperature industrial cold storage complexes and high-bay dry warehousing designed for sensitive food ingredients and finished goods preservation.",
+        biz5Title: "Export Terminals & Handling",
+        biz5Desc: "High-throughput loading, unloading, and bulk material handling terminals facilitating regional and international grain and food trade corridors.",
+        biz6Tag: "ROAD & RAIL FREIGHT NETWORK",
+        biz6Title: "Transportation & Industrial Logistics",
+        biz6Desc: "Coordinated bulk hopper railcars, specialized grain transport fleets, and intermodal dispatch systems connecting origin storage silos directly to processing plants, cold warehouses, and export gateways.",
+        biz6Meta: "Bulk Grain & Cold-Chain Distribution",
+        exploreMore: "Explore More",
+
+        infraLabel: "Operational Scale",
+        infraTitle: "Infrastructure Built for Scale.",
+        infraSubtitle: "Integrated facilities and industrial capabilities supporting the movement, storage and transformation of grain.",
+        editableBadge: "[Editable Metric Placeholder]",
+        stat1Value: "[---,--- MT]",
+        stat1Label: "Total Grain Silo Storage Capacity",
+        stat1Note: "To be populated with verified engineering capacity data.",
+        stat2Value: "[--- MT / Day]",
+        stat2Label: "Grain Processing & Milling Throughput",
+        stat2Note: "To be populated with verified daily milling capacity.",
+        stat3Value: "[--,--- m² / MT]",
+        stat3Label: "Cold Storage & Industrial Warehousing",
+        stat3Note: "To be populated with verified warehouse footprint.",
+        stat4Value: "[-- Hubs]",
+        stat4Label: "Logistics & Export Terminal Network",
+        stat4Note: "To be populated with verified facility and terminal count.",
+
+        vcLabel: "End-to-End Integration",
+        vcTitle: "From Grain to Industry.",
+        vcSubtitle: "ARDIN GHALLEH coordinates every stage of the industrial grain lifecycle—eliminating supply chain fragmentation from origin intake to international export.",
+        vc1Title: "Grain Sourcing",
+        vc1Desc: "Quality-graded procurement, intake inspection, and bulk reception from domestic and international origins.",
+        vc2Title: "Storage & Silos",
+        vc2Desc: "Climate-monitored industrial silos preserving grain integrity and strategic reserves year-round.",
+        vc3Title: "Processing",
+        vc3Desc: "Automated milling and separation converting raw grains into specialized industrial flours and ingredients.",
+        vc4Title: "Food Manufacturing",
+        vc4Desc: "High-volume industrial manufacturing of pasta, confectionery, and chocolate product lines.",
+        vc5Title: "Packaging & Handling",
+        vc5Desc: "Bulk bagging, palletization, cold warehousing, and automated conveyor loading systems.",
+        vc6Title: "Distribution & Export",
+        vc6Desc: "Road, rail, and port terminal dispatch serving domestic industrial clients and global export markets.",
+
+        qualLabel: "Operational Standards",
+        qualTitle: "Precision in Every Stage.",
+        qualIntro: "Industrial reliability is achieved through disciplined process engineering, continuous monitoring, and synchronized logistics across every facility.",
+        qual1Title: "Quality Management",
+        qual1Desc: "Systematic laboratory testing and traceability protocols from raw grain reception through finished product dispatch.",
+        qual2Title: "Modern Industrial Infrastructure",
+        qual2Desc: "Automated silo monitoring, high-speed conveyors, and modern milling equipment designed for continuous operation.",
+        qual3Title: "Operational Efficiency",
+        qual3Desc: "Streamlined material handling and energy-conscious processing workflows minimizing transit loss and turnaround times.",
+        qual4Title: "Integrated Supply Chain",
+        qual4Desc: "Direct coordination between storage hubs, manufacturing plants, cold warehousing, and rail/road transport corridors.",
+
+        profLabel: "Corporate Profile",
+        profTitle: "An Integrated Group. A Connected Industry.",
+        profDesc: "Explore our organizational structure, industrial infrastructure overview, business divisions, and strategic development framework in the official ARDIN GHALLEH Corporate Profile.",
+        profCtaDownload: "Download Company Profile (PDF Placeholder)",
+        profCtaContact: "Request Institutional Briefing",
+
+        newsLabel: "Editorial & Briefings",
+        newsTitle: "Latest News & Insights",
+        newsSampleNotice: "[Editable Editorial Placeholders]",
+        art1Cat: "Industrial Infrastructure",
+        art1Date: "[YYYY-MM-DD]",
+        art1Title: "Modernizing High-Capacity Grain Storage & Automated Aeration Systems",
+        art1Excerpt: "An overview of how automated temperature telemetry and enclosed conveyor infrastructure strengthen long-term grain preservation and supply chain resilience.",
+        art2Cat: "Logistics & Export",
+        art2Date: "[YYYY-MM-DD]",
+        art2Title: "Synchronizing Rail, Road & Export Terminal Operations for Bulk Commodities",
+        art2Excerpt: "Examining integrated loading/unloading infrastructure and intermodal freight scheduling to optimize bulk grain and processed food distribution.",
+        art3Cat: "Food Manufacturing",
+        art3Date: "[YYYY-MM-DD]",
+        art3Title: "Vertical Integration: Connecting Flour Milling to Pasta & Confectionery Production",
+        art3Excerpt: "How direct upstream milling control ensures consistent raw material specifications across downstream industrial food manufacturing lines.",
+        readMore: "Read More",
+
+        contactLabel: "Commercial & Institutional Relations",
+        contactTitle: "Let's Build the Next Chapter Together.",
+        contactSubtitle: "Connect with our commercial, logistics, and industrial divisions regarding grain storage capacity, bulk flour supply, food manufacturing partnerships, or export terminal services.",
+        officeLabel: "Corporate Headquarters",
+        officePlaceholder: "[Editable Office Address Placeholder — Street, Industrial Zone / District, City, Country]",
+        phoneLabel: "Telephone & Commercial Desk",
+        phonePlaceholder: "[+00 (00) 0000-0000 — Editable Phone Placeholder]",
+        emailLabel: "Official Corporate Email",
+        emailPlaceholder: "[info@ardinghalleh-placeholder.com]",
+
+        formNameLabel: "Full Name *",
+        formCompanyLabel: "Company / Organization *",
+        formEmailLabel: "Corporate Email *",
+        formPhoneLabel: "Phone Number",
+        formCategoryLabel: "Business Inquiry Category *",
+        optSilos: "Grain Storage & Industrial Silos",
+        optMilling: "Grain Processing & Flour Milling",
+        optManufacturing: "Food Manufacturing (Pasta, Confectionery, Chocolate)",
+        optCold: "Cold Storage & Industrial Warehousing",
+        optExport: "Export Terminals & Bulk Handling",
+        optLogistics: "Road & Rail Transportation & Logistics",
+        optCorporate: "Corporate & Institutional Partnerships",
+        formMessageLabel: "Project / Inquiry Details *",
+        formSubmit: "Submit Business Inquiry",
+        formSuccess: "Thank you. Your inquiry has been logged for review by the ARDIN GHALLEH commercial desk.",
+
+        footerDesc: "An integrated grain, food-processing, industrial silo storage, cold warehousing, and export logistics group built for long-term industrial reliability.",
+        footerLangSwitch: "Switch Language: فارسی / EN",
+        footerNavTitle: "Navigation",
+        footerDivTitle: "Business Divisions",
+        footerContactTitle: "Corporate Contact",
+        copyright: "© 2026 ARDIN GHALLEH Food Industries Group. All rights reserved.",
+        footerNote: "Integrated Grain, Food Processing & Industrial Infrastructure",
+        modalCta: "Inquire About This Division",
+        modalClose: "Close"
+      },
+
+      fa: {
+        brandName: "آردین غله",
+        brandTagline: "صنایع غذایی و زیرساخت صنعتی",
+        navHome: "صفحه اصلی",
+        navAbout: "درباره ما",
+        navBusiness: "حوزه‌های کسب‌وکار",
+        navInfra: "زیرساخت‌ها",
+        navProducts: "محصولات و خدمات",
+        navNews: "اخبار و تحلیل‌ها",
+        navContact: "تماس با ما",
+        ctaContact: "تماس با ما",
+
+        heroEyebrow: "گروه صنعتی یکپارچه",
+        heroTitle: "پیوند غله، صنعت و فردا.",
+        heroSubtitle: "یک زیست‌بوم صنعتی یکپارچه که ذخیره‌سازی غلات، فرآوری، تولید صنایع غذایی و لجستیک را از طریق زیرساخت‌های مدرن و توانمندی عملیاتی به یکدیگر متصل می‌کند.",
+        heroCtaPrimary: "کشف حوزه‌های کسب‌وکار",
+        heroCtaSecondary: "تماس با ما",
+        heroPillar1: "سیلوهای صنعتی و ذخیره‌سازی",
+        heroPillar2: "آسیابانی و فرآوری غلات",
+        heroPillar3: "تولید صنایع غذایی",
+        heroPillar4: "پایانه‌های صادراتی و لجستیک",
+
+        aboutLabel: "معرفی گروه",
+        aboutTitle: "ساختن آینده‌ای یکپارچه برای صنعت غله و غذا",
+        aboutDesc1: "گروه صنعتی آردین غله به عنوان یک مجموعه یکپارچه، تأمین غلات را به ذخیره‌سازی در مقیاس بزرگ، آسیابانی دقیق، تولید صنایع غذایی و لجستیک چندوجهی متصل می‌سازد.",
+        aboutDesc2: "این گروه با تکیه بر زیرساخت‌های سیلوهای صنعتی با ظرفیت بالا و سامانه‌های مکانیزه انتقال مواد، تداوم زنجیره تأمین را برای صنایع غذایی داخلی و بازارهای صادراتی تضمین می‌کند.",
+        aboutCta: "درباره ما و پروفایل شرکت",
+        aboutImgCaption: "زیرساخت یکپارچه ذخیره‌سازی و انتقال غلات",
+
+        cap1Title: "ذخیره‌سازی غلات",
+        cap1Desc: "سیلوهای صنعتی با ظرفیت بالا مجهز به سامانه‌های هوادهی مکانیزه، پایش دما و نگهداری استاندارد.",
+        cap2Title: "فرآوری غلات",
+        cap2Desc: "خطوط مدرن آسیابانی و فرآوری غلات برای تأمین مشخصات فنی دقیق صنایع غذایی.",
+        cap3Title: "تولید صنایع غذایی",
+        cap3Desc: "خطوط تولید مکانیزه ماکارونی، شیرینی و شکلات با مقیاس صنعتی و کیفیت پایدار.",
+        cap4Title: "لجستیک صنعتی",
+        cap4Desc: "سردخانه‌های صنعتی، پایانه‌های صادراتی و شبکه یکپارچه حمل‌ونقل جاده‌ای و ریلی.",
+
+        bizLabel: "بخش‌های اصلی",
+        bizTitle: "زیست‌بوم یکپارچه کسب‌وکار",
+        bizIntro: "شش بخش صنعتی هم‌افزا که تحت نظام واحد مدیریت کیفیت و هماهنگی لجستیکی فعالیت می‌کنند.",
+        bizPrimaryBadge: "حوزه محوری و اصلی",
+        biz1Tag: "زیرساخت ذخیره‌سازی",
+        biz1Title: "ذخیره‌سازی غلات و سیلوهای صنعتی",
+        biz1Desc: "حوزه بنیادین فعالیت گروه که به تخلیه، بوجاری، خشک‌کردن و نگهداری بلندمدت غلات در مجتمع‌های سیلوی فلزی و بتنی مجهز به سیستم‌های انتقال مکانیزه اختصاص دارد.",
+        biz1Meta: "انتقال مکانیزه و هوادهی هوشمند",
+        biz2Tag: "آسیابانی و تبدیل",
+        biz2Title: "فرآوری غلات و تولید آرد",
+        biz2Desc: "تأسیسات مدرن آسیابانی و آماده‌سازی غلات برای تولید انواع آردهای صنعتی و سمولینا متناسب با نیاز کارخانجات و صنایع پخت.",
+        biz3Title: "تولید صنایع غذایی",
+        biz3Desc: "تولید یکپارچه انواع پاستا و ماکارونی، شیرینی و شکلات با بهره‌گیری مستقیم از آرد و مواد اولیه تولیدی در واحدهای فرآوری گروه.",
+        biz4Title: "سردخانه و انبارداری صنعتی",
+        biz4Desc: "مجتمع‌های سردخانه‌ای چنددمایی و انبارهای صنعتی استاندارد برای نگهداری مواد اولیه حساس غذایی و محصولات نهایی.",
+        biz5Title: "پایانه‌های صادراتی و تخلیه و بارگیری",
+        biz5Desc: "پایانه‌های مکانیزه بارگیری، تخلیه و جابه‌جایی فله غلات جهت پشتیبانی از کریدورهای بازرگانی منطقه‌ای و صادراتی.",
+        biz6Tag: "شبکه حمل‌ونقل جاده‌ای و ریلی",
+        biz6Title: "حمل‌ونقل و لجستیک صنعتی",
+        biz6Desc: "ناوگان تخصصی حمل غلات فله، واگن‌های باری و سامانه‌های اعزام ترکیبی که سیلوهای مبدا را مستقیماً به کارخانجات فرآوری، سردخانه‌ها و پایانه‌های صادراتی متصل می‌کند.",
+        biz6Meta: "توزیع فله غلات و زنجیره سرد",
+        exploreMore: "اطلاعات بیشتر",
+
+        infraLabel: "مقیاس عملیاتی",
+        infraTitle: "زیرساختی ساخته شده برای مقیاس بزرگ.",
+        infraSubtitle: "تأسیسات یکپارچه و توانمندی‌های صنعتی برای پشتیبانی از جابه‌جایی، ذخیره‌سازی و فرآوری غلات.",
+        editableBadge: "[فیلد قابل ویرایش — در انتظار داده‌های تاییدشده]",
+        stat1Value: "[---,--- تن]",
+        stat1Label: "ظرفیت کل ذخیره‌سازی سیلوهای غلات",
+        stat1Note: "این بخش با آمار رسمی و مهندسی ظرفیت سیلوها تکمیل خواهد شد.",
+        stat2Value: "[--- تن در روز]",
+        stat2Label: "ظرفیت فرآوری و آسیابانی غلات",
+        stat2Note: "این بخش با آمار تاییدشده تولید روزانه تکمیل خواهد شد.",
+        stat3Value: "[--,--- مترمربع / تن]",
+        stat3Label: "ظرفیت سردخانه و انبارداری صنعتی",
+        stat3Note: "این بخش با متراژ و ظرفیت رسمی انبارها تکمیل خواهد شد.",
+        stat4Value: "[-- مرکز]",
+        stat4Label: "شبکه پایانه‌های صادراتی و لجستیک",
+        stat4Note: "این بخش با تعداد دقیق مراکز و پایانه‌ها تکمیل خواهد شد.",
+
+        vcLabel: "یکپارچگی سرتاسری",
+        vcTitle: "از غله تا صنعت.",
+        vcSubtitle: "آردین غله تمامی مراحل چرخه صنعتی غله را هماهنگ می‌کند و گسستگی زنجیره تأمین را از پذیرش در مبدا تا صادرات بین‌المللی از میان برمی‌دارد.",
+        vc1Title: "تأمین غلات",
+        vc1Desc: "تأمین درجه‌بندی‌شده، بازرسی کیفی ورودی و پذیرش فله غلات از مبادی داخلی و بین‌المللی.",
+        vc2Title: "ذخیره‌سازی و سیلوها",
+        vc2Desc: "سیلوهای صنعتی مجهز به پایش شرایط محیطی برای حفظ کیفیت غلات و ذخایر راهبردی در تمام فصول.",
+        vc3Title: "فرآوری و آسیابانی",
+        vc3Desc: "آسیابانی مکانیزه و جداسازی دقیق برای تبدیل غلات خام به آردهای تخصصی و مواد اولیه صنعتی.",
+        vc4Title: "تولید صنایع غذایی",
+        vc4Desc: "تولید صنعتی در مقیاس بالا در خطوط پاستا، شیرینی و فرآورده‌های شکلاتی.",
+        vc5Title: "بسته‌بندی و جابه‌جایی",
+        vc5Desc: "کیسه‌گیری فله، پالت‌بندی، انبارداری سرد و سامانه‌های بارگیری مکانیزه.",
+        vc6Title: "توزیع و صادرات",
+        vc6Desc: "ارسال جاده‌ای، ریلی و پایانه‌های بندری برای مشتریان صنعتی داخلی و بازارهای صادراتی.",
+
+        qualLabel: "استانداردهای عملیاتی",
+        qualTitle: "دقت در هر مرحله.",
+        qualIntro: "قابلیت اطمینان صنعتی از طریق مهندسی دقیق فرآیندها، پایش مستمر و لجستیک هماهنگ در تمامی تأسیسات حاصل می‌شود.",
+        qual1Title: "مدیریت کیفیت",
+        qual1Desc: "آزمون‌های آزمایشگاهی منظم و پروتکل‌های ردیابی از لحظه پذیرش غله خام تا تحویل محصول نهایی.",
+        qual2Title: "زیرساخت صنعتی مدرن",
+        qual2Desc: "سامانه‌های هوشمند پایش سیلو، نوار نقاله‌های پرسرعت و تجهیزات مدرن آسیابانی برای بهره‌برداری پیوسته.",
+        qual3Title: "بهره‌وری عملیاتی",
+        qual3Desc: "فرآیندهای بهینه انتقال مواد و مدیریت انرژی که ضایعات جابه‌جایی و زمان توقف را به حداقل می‌رساند.",
+        qual4Title: "زنجیره تأمین یکپارچه",
+        qual4Desc: "هماهنگی مستقیم میان مراکز ذخیره‌سازی، کارخانجات تولیدی، سردخانه‌ها و کریدورهای حمل‌ونقل ریلی و جاده‌ای.",
+
+        profLabel: "پروفایل سازمانی",
+        profTitle: "یک گروه یکپارچه. یک صنعت متصل.",
+        profDesc: "ساختار سازمانی، چشم‌انداز توسعه، توانمندی‌های زیرساختی و بخش‌های عملیاتی گروه صنعتی آردین غله را در پروفایل رسمی شرکت مطالعه نمایید.",
+        profCtaDownload: "دانلود پروفایل شرکت (فایل نمونه PDF)",
+        profCtaContact: "درخواست جلسه معرفی سازمانی",
+
+        newsLabel: "اخبار و تحلیل‌های صنعت",
+        newsTitle: "آخرین اخبار و دیدگاه‌ها",
+        newsSampleNotice: "[محتوای نمونه قابل ویرایش]",
+        art1Cat: "زیرساخت صنعتی",
+        art1Date: "[۱۴۰۵/۰۰/۰۰]",
+        art1Title: "نوسازی سیلوهای ذخیره‌سازی غلات با ظرفیت بالا و سامانه‌های هوادهی هوشمند",
+        art1Excerpt: "بررسی نقش پایش دمایی خودکار و سیستم‌های انتقال سرپوشیده در ارتقای کیفیت نگهداری بلندمدت غلات و پایداری زنجیره تأمین.",
+        art2Cat: "لجستیک و صادرات",
+        art2Date: "[۱۴۰۵/۰۰/۰۰]",
+        art2Title: "هم‌افزایی حمل‌ونقل ریلی، جاده‌ای و پایانه‌های صادراتی در جابه‌جایی کالاهای فله",
+        art2Excerpt: "تحلیل زیرساخت‌های یکپارچه تخلیه و بارگیری و برنامه‌ریزی حمل ترکیبی برای بهینه‌سازی توزیع غلات و محصولات غذایی.",
+        art3Cat: "صنایع غذایی",
+        art3Date: "[۱۴۰۵/۰۰/۰۰]",
+        art3Title: "یکپارچگی عمودی: اتصال خطوط آسیابانی آرد به تولید پاستا و محصولات شیرینی و شکلات",
+        art3Excerpt: "چگونه کنترل مستقیم فرآیند آسیابانی موجب ثبات مشخصات مواد اولیه در خطوط تولید صنایع غذایی پایین‌دستی می‌شود.",
+        readMore: "مطالعه بیشتر",
+
+        contactLabel: "روابط تجاری و سازمانی",
+        contactTitle: "فصل بعدی را با هم بسازیم.",
+        contactSubtitle: "برای هماهنگی در زمینه ظرفیت ذخیره‌سازی غلات، تأمین آرد صنعتی، همکاری در تولید صنایع غذایی یا خدمات پایانه‌های صادراتی با بخش‌های بازرگانی و صنعتی ما در ارتباط باشید.",
+        officeLabel: "دفتر مرکزی گروه",
+        officePlaceholder: "[محل درج نشانی رسمی دفتر مرکزی — شهر، منطقه صنعتی / خیابان، پلاک]",
+        phoneLabel: "تلفن و واحد بازرگانی",
+        phonePlaceholder: "[۰۰۰۰-۰۰۰۰ (۰۲۱) ۹۸+ — شماره تماس قابل ویرایش]",
+        emailLabel: "پست الکترونیکی رسمی",
+        emailPlaceholder: "[info@ardinghalleh-placeholder.com]",
+
+        formNameLabel: "نام و نام خانوادگی *",
+        formCompanyLabel: "نام شرکت / سازمان *",
+        formEmailLabel: "ایمیل سازمانی *",
+        formPhoneLabel: "شماره تماس",
+        formCategoryLabel: "موضوع درخواست همکاری *",
+        optSilos: "ذخیره‌سازی غلات و سیلوهای صنعتی",
+        optMilling: "فرآوری غلات و تولید آرد",
+        optManufacturing: "تولید صنایع غذایی (ماکارونی، شیرینی و شکلات)",
+        optCold: "سردخانه و انبارداری صنعتی",
+        optExport: "پایانه‌های صادراتی و تخلیه و بارگیری",
+        optLogistics: "حمل‌ونقل جاده‌ای، ریلی و لجستیک",
+        optCorporate: "همکاری‌های سازمانی و سرمایه‌گذاری",
+        formMessageLabel: "شرح درخواست یا پروژه *",
+        formSubmit: "ارسال درخواست همکاری",
+        formSuccess: "سپاسگزاریم. درخواست شما ثبت شد و توسط واحد بازرگانی گروه آردین غله بررسی خواهد شد.",
+
+        footerDesc: "گروه صنعتی یکپارچه در حوزه ذخیره‌سازی غلات، آسیابانی، تولید صنایع غذایی، سردخانه‌های صنعتی و لجستیک صادراتی.",
+        footerLangSwitch: "تغییر زبان: EN / فارسی",
+        footerNavTitle: "دسترسی سریع",
+        footerDivTitle: "بخش‌های کسب‌وکار",
+        footerContactTitle: "اطلاعات تماس",
+        copyright: "© ۱۴۰۵ گروه صنایع غذایی آردین غله. تمامی حقوق محفوظ است.",
+        footerNote: "زنجیره یکپارچه غله، صنایع غذایی و زیرساخت‌های صنعتی",
+        modalCta: "ثبت استعلام برای این بخش",
+        modalClose: "بستن"
+      }
+    };
+
+    // Division & Article Details for Interactive Modal
+    const modalContent = {
+      silos: {
+        en: {
+          eyebrow: "DIVISION 01 — PRIMARY INFRASTRUCTURE",
+          title: "Grain Storage & Industrial Silos",
+          body: [
+            "ARDIN GHALLEH's core industrial foundation centers on large-scale grain reception, cleaning, drying, and multi-season silo storage.",
+            "Facilities incorporate enclosed chain and belt conveyors, automated aeration control, and real-time thermal monitoring to preserve grain quality for domestic milling and export dispatch."
+          ]
+        },
+        fa: {
+          eyebrow: "بخش ۰۱ — زیرساخت محوری گروه",
+          title: "ذخیره‌سازی غلات و سیلوهای صنعتی",
+          body: [
+            "بنیان اصلی فعالیت گروه آردین غله بر پذیرش در مقیاس بزرگ، بوجاری، خشک‌کردن و ذخیره‌سازی بلندمدت غلات در سیلوهای صنعتی استوار است.",
+            "این تأسیسات مجهز به نوار نقاله‌های سرپوشیده، سامانه‌های هوادهی هوشمند و پایش لحظه‌ای دما هستند تا کیفیت غلات برای مصرف کارخانجات و صادرات حفظ شود."
+          ]
+        }
+      },
+      milling: {
+        en: {
+          eyebrow: "DIVISION 02 — GRAIN TRANSFORMATION",
+          title: "Grain Processing & Flour Milling",
+          body: [
+            "Our milling complexes transform stored wheat and grains into precision-graded flours and semolina.",
+            "Automated conditioning, roller milling, and sifting lines deliver consistent rheological properties required by industrial bakeries, pasta plants, and confectionery manufacturers."
+          ]
+        },
+        fa: {
+          eyebrow: "بخش ۰۲ — فرآوری و تبدیل غلات",
+          title: "فرآوری غلات و تولید آرد",
+          body: [
+            "مجتمع‌های آسیابانی گروه، گندم و غلات ذخیره‌شده را به انواع آردهای تخصصی و سمولینا با درجه‌بندی دقیق تبدیل می‌کنند.",
+            "خطوط تمام‌اتوماتیک آسیاب و الک، ثبات ویژگی‌های کیفی مورد نیاز صنایع پخت، کارخانجات ماکارونی و تولیدکنندگان شیرینی را تضمین می‌نماید."
+          ]
+        }
+      },
+      manufacturing: {
+        en: {
+          eyebrow: "DIVISION 03 — DOWNSTREAM PRODUCTION",
+          title: "Food Manufacturing (Pasta, Confectionery & Chocolate)",
+          body: [
+            "Leveraging direct flour and ingredient integration from our upstream facilities, ARDIN GHALLEH operates industrial production lines for pasta, confectionery, and chocolate products.",
+            "Automated extrusion, drying, molding, and packaging lines ensure scalable output and consistent product integrity."
+          ]
+        },
+        fa: {
+          eyebrow: "بخش ۰۳ — تولید محصولات غذایی",
+          title: "تولید صنایع غذایی (ماکارونی، شیرینی و شکلات)",
+          body: [
+            "با بهره‌گیری مستقیم از آرد و مواد اولیه تولیدشده در واحدهای بالادستی گروه، آردین غله خطوط صنعتی تولید ماکارونی، شیرینی و شکلات را اداره می‌کند.",
+            "خطوط مکانیزه شکل‌دهی، خشک‌کن و بسته‌بندی، تولید در مقیاس بالا و یکنواختی کیفیت محصولات را فراهم می‌سازد."
+          ]
+        }
+      },
+      coldstorage: {
+        en: {
+          eyebrow: "DIVISION 04 — PRESERVATION INFRASTRUCTURE",
+          title: "Cold Storage & Industrial Warehousing",
+          body: [
+            "Multi-zone temperature-controlled cold storage and high-bay dry warehousing support raw materials, confectionery ingredients, and finished food inventories.",
+            "Integrated warehouse management systems maintain strict inventory rotation and thermal stability."
+          ]
+        },
+        fa: {
+          eyebrow: "بخش ۰۴ — زیرساخت نگهداری",
+          title: "سردخانه و انبارداری صنعتی",
+          body: [
+            "سردخانه‌های صنعتی چنددمایی و انبارهای خشک مرتفع از نگهداری مواد اولیه، ترکیبات شکلات و شیرینی و محصولات نهایی پشتیبانی می‌کنند.",
+            "سامانه‌های مدیریت انبار، کنترل دقیق گردش موجودی و پایداری دمایی را تضمین می‌نمایند."
+          ]
+        }
+      },
+      terminals: {
+        en: {
+          eyebrow: "DIVISION 05 — TRADE CORRIDORS",
+          title: "Export Terminals & Material Handling",
+          body: [
+            "Purpose-built loading, unloading, and bulk transfer terminals connect inland grain reserves to regional and international export routes.",
+            "High-capacity pneumatic and mechanical handling systems reduce vessel, rail, and truck turnaround times."
+          ]
+        },
+        fa: {
+          eyebrow: "بخش ۰۵ — کریدورهای بازرگانی",
+          title: "پایانه‌های صادراتی و تخلیه و بارگیری",
+          body: [
+            "پایانه‌های تخصصی بارگیری، تخلیه و انتقال فله، ذخایر غلات را به مسیرهای بازرگانی منطقه‌ای و بین‌المللی متصل می‌سازند.",
+            "سامانه‌های مکانیزه و پنوماتیک با ظرفیت بالا، زمان توقف ناوگان ریلی، جاده‌ای و دریایی را کاهش می‌دهند."
+          ]
+        }
+      },
+      logistics: {
+        en: {
+          eyebrow: "DIVISION 06 — MULTIMODAL FREIGHT",
+          title: "Transportation & Industrial Logistics",
+          body: [
+            "Coordinated road and rail logistics operations link grain origins, storage silos, processing facilities, cold warehouses, and export terminals.",
+            "Dedicated bulk grain transport and temperature-controlled distribution fleets ensure uninterrupted industrial supply."
+          ]
+        },
+        fa: {
+          eyebrow: "بخش ۰۶ — حمل‌ونقل ترکیبی",
+          title: "حمل‌ونقل و لجستیک صنعتی",
+          body: [
+            "عملیات هماهنگ حمل‌ونقل جاده‌ای و ریلی، مبادی تأمین غله، سیلوها، کارخانجات فرآوری، سردخانه‌ها و پایانه‌های صادراتی را به هم پیوند می‌دهد.",
+            "ناوگان تخصصی حمل فله غلات و توزیع کنترل‌شده، تداوم تأمین صنعتی را تضمین می‌کند."
+          ]
+        }
+      }
+    };
+
+    // Header Scroll Transition Logic
+    const header = document.getElementById('site-header');
+    const logoPillarLeft = document.getElementById('logo-pillar-left');
+    const logoTitle = document.getElementById('logo-title');
+    const logoSubtitle = document.getElementById('logo-subtitle');
+
+    function updateHeaderOnScroll() {
+      if (window.scrollY > 40) {
+        header.classList.remove('bg-transparent', 'text-white', 'border-white/15');
+        header.classList.add('bg-white/95', 'backdrop-blur-md', 'text-brand-charcoal', 'border-brand-stone', 'shadow-xs');
+        logoPillarLeft.setAttribute('fill', '#1E4939');
+        logoTitle.classList.remove('text-white');
+        logoTitle.classList.add('text-brand-green');
+        logoSubtitle.classList.remove('text-white/80');
+        logoSubtitle.classList.add('text-brand-muted');
+      } else {
+        header.classList.add('bg-transparent', 'text-white', 'border-white/15');
+        header.classList.remove('bg-white/95', 'backdrop-blur-md', 'text-brand-charcoal', 'border-brand-stone', 'shadow-xs');
+        logoPillarLeft.setAttribute('fill', '#FFFFFF');
+        logoTitle.classList.add('text-white');
+        logoTitle.classList.remove('text-brand-green');
+        logoSubtitle.classList.add('text-white/80');
+        logoSubtitle.classList.remove('text-brand-muted');
+      }
+    }
+
+    window.addEventListener('scroll', updateHeaderOnScroll, { passive: true });
+    window.addEventListener('load', updateHeaderOnScroll);
+
+    // Bilingual Switcher (Preserves exact scroll position & updates LTR/RTL direction)
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'fa' : 'en';
+      const htmlEl = document.documentElement;
+      htmlEl.setAttribute('lang', currentLang);
+      htmlEl.setAttribute('dir', currentLang === 'fa' ? 'rtl' : 'ltr');
+
+      // Update all elements with data-i18n attribute
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[currentLang] && i18n[currentLang][key]) {
+          el.textContent = i18n[currentLang][key];
+        }
+      });
+
+      // Update mobile toggle label
+      const mobileToggle = document.getElementById('lang-label-mobile');
+      if (mobileToggle) {
+        mobileToggle.textContent = currentLang === 'en' ? 'فارسی' : 'EN';
+      }
+    }
+
+    // Mobile Navigation Drawer
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.add('hidden');
+    }
+
+    // Modal Controls
+    function openDivisionModal(key) {
+      const data = modalContent[key]?.[currentLang];
+      if (!data) return;
+      document.getElementById('modal-eyebrow').textContent = data.eyebrow;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-body').innerHTML = data.body.map(p => `<p>${p}</p>`).join('');
+      const modal = document.getElementById('editorial-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function openArticleModal(num) {
+      const title = i18n[currentLang][`art${num}Title`];
+      const cat = i18n[currentLang][`art${num}Cat`];
+      const excerpt = i18n[currentLang][`art${num}Excerpt`];
+      const note = currentLang === 'en'
+        ? 'This is an editable editorial article placeholder. Full corporate press releases and technical insights can be populated via the content management structure.'
+        : 'این بخش یک پیش‌نمایش مقاله قابل ویرایش است. متن کامل اطلاعیه‌های خبری و تحلیل‌های تخصصی از طریق ساختار مدیریت محتوا بارگذاری خواهد شد.';
+
+      document.getElementById('modal-eyebrow').textContent = cat;
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-body').innerHTML = `<p>${excerpt}</p><p class="p-4 bg-brand-offwhite border-s-2 border-brand-gold text-xs">${note}</p>`;
+      const modal = document.getElementById('editorial-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function triggerProfileDownload() {
+      const isEn = currentLang === 'en';
+      document.getElementById('modal-eyebrow').textContent = isEn ? 'CORPORATE DOCUMENTATION' : 'مستندات سازمانی';
+      document.getElementById('modal-title').textContent = isEn ? 'ARDIN GHALLEH Corporate Profile (PDF Placeholder)' : 'پروفایل سازمانی گروه صنعتی آردین غله';
+      document.getElementById('modal-body').innerHTML = isEn
+        ? '<p>The official corporate profile PDF link is configured as an editable asset placeholder until the final approved corporate brochure file is uploaded.</p>'
+        : '<p>پیوند دانلود فایل PDF پروفایل رسمی شرکت به صورت فیلد قابل ویرایش تنظیم شده است و پس از بارگذاری نسخه نهایی کاتالوگ سازمانی فعال خواهد شد.</p>';
+      const modal = document.getElementById('editorial-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('editorial-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Contact Form Submission (No alert())
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      const feedback = document.getElementById('form-feedback');
+      feedback.classList.remove('hidden');
+      event.target.reset();
+    }
+
+    // Close modal on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+  </script>
+</body>
+</html>
