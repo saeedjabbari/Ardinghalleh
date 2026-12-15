@@ -10,19 +10,19 @@ export type DivisionId =
 
 export const ASSETS = {
   logos: {
-    enFull: '/assets/aistudio/ardin_ghalleh_en_477a14e4.png',
-    faFull: '/assets/aistudio/ardin_ghalleh_farsi_ee65e460.png',
-    markOnDark: '/assets/aistudio/logo_on_dark_back_804d3af1.png',
-    markOnLight: '/assets/aistudio/logo_on_white_back_05593f81.png',
+    enFull: `${import.meta.env.BASE_URL}assets/aistudio/ardin_ghalleh_en_477a14e4.png`,
+    faFull: `${import.meta.env.BASE_URL}assets/aistudio/ardin_ghalleh_farsi_ee65e460.png`,
+    markOnDark: `${import.meta.env.BASE_URL}assets/aistudio/logo_on_dark_back_804d3af1.png`,
+    markOnLight: `${import.meta.env.BASE_URL}assets/aistudio/logo_on_white_back_05593f81.png`,
   },
   images: {
-    heroWarehouse: '/src/assets/images/hero_warehouse_interior_1797272922822.jpg',
-    heroSilos: '/src/assets/images/hero_grain_silos_1797269567576.jpg',
-    siloTowers: '/src/assets/images/facility_silo_towers_1797269568251.jpg',
-    flourMilling: '/src/assets/images/flour_milling_plant_1797269568803.jpg',
-    foodManufacturing: '/src/assets/images/food_manufacturing_line_1797269568654.jpg',
-    exportTerminal: '/src/assets/images/export_terminal_logistics_1797269568614.jpg',
-    qualityLab: '/src/assets/images/quality_control_lab_1797269570370.jpg',
+    heroWarehouse: `${import.meta.env.BASE_URL}src/assets/images/hero_warehouse_interior_1797272922822.jpg`,
+    heroSilos: `${import.meta.env.BASE_URL}src/assets/images/hero_grain_silos_1797269567576.jpg`,
+    siloTowers: `${import.meta.env.BASE_URL}src/assets/images/facility_silo_towers_1797269568251.jpg`,
+    flourMilling: `${import.meta.env.BASE_URL}src/assets/images/flour_milling_plant_1797269568803.jpg`,
+    foodManufacturing: `${import.meta.env.BASE_URL}src/assets/images/food_manufacturing_line_1797269568654.jpg`,
+    exportTerminal: `${import.meta.env.BASE_URL}src/assets/images/export_terminal_logistics_1797269568614.jpg`,
+    qualityLab: `${import.meta.env.BASE_URL}src/assets/images/quality_control_lab_1797269570370.jpg`,
   },
 } as const;
 
