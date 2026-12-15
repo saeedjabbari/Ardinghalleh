@@ -5,7 +5,7 @@ import sharp from 'sharp';
 const imageDir = path.resolve('src/assets/images');
 const entries = await fs.readdir(imageDir, { withFileTypes: true });
 const sourceImages = entries
-  .filter((entry) => entry.isFile() && /\\.(jpe?g)$/i.test(entry.name))
+  .filter((entry) => entry.isFile() && /\.(jpe?g)$/i.test(entry.name))
   .map((entry) => entry.name);
 
 if (sourceImages.length === 0) {
@@ -14,7 +14,7 @@ if (sourceImages.length === 0) {
 
 await Promise.all(sourceImages.map(async (fileName) => {
   const inputPath = path.join(imageDir, fileName);
-  const outputPath = path.join(imageDir, fileName.replace(/\\.jpe?g$/i, '.webp'));
+  const outputPath = path.join(imageDir, fileName.replace(/\.jpe?g$/i, '.webp'));
 
   await sharp(inputPath)
     .rotate()
