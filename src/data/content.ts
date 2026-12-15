@@ -16,13 +16,13 @@ export const ASSETS = {
     markOnLight: `${import.meta.env.BASE_URL}assets/aistudio/logo_on_white_back_05593f81.png`,
   },
   images: {
-    heroWarehouse: `${import.meta.env.BASE_URL}src/assets/images/hero_warehouse_interior_1797272922822.jpg`,
-    heroSilos: `${import.meta.env.BASE_URL}src/assets/images/hero_grain_silos_1797269567576.jpg`,
-    siloTowers: `${import.meta.env.BASE_URL}src/assets/images/facility_silo_towers_1797269568251.jpg`,
-    flourMilling: `${import.meta.env.BASE_URL}src/assets/images/flour_milling_plant_1797269568803.jpg`,
-    foodManufacturing: `${import.meta.env.BASE_URL}src/assets/images/food_manufacturing_line_1797269568654.jpg`,
-    exportTerminal: `${import.meta.env.BASE_URL}src/assets/images/export_terminal_logistics_1797269568614.jpg`,
-    qualityLab: `${import.meta.env.BASE_URL}src/assets/images/quality_control_lab_1797269570370.jpg`,
+    heroWarehouse: `${import.meta.env.BASE_URL}src/assets/images/hero_warehouse_interior_1797272922822.webp`,
+    heroSilos: `${import.meta.env.BASE_URL}src/assets/images/hero_grain_silos_1797269567576.webp`,
+    siloTowers: `${import.meta.env.BASE_URL}src/assets/images/facility_silo_towers_1797269568251.webp`,
+    flourMilling: `${import.meta.env.BASE_URL}src/assets/images/flour_milling_plant_1797269568803.webp`,
+    foodManufacturing: `${import.meta.env.BASE_URL}src/assets/images/food_manufacturing_line_1797269568654.webp`,
+    exportTerminal: `${import.meta.env.BASE_URL}src/assets/images/export_terminal_logistics_1797269568614.webp`,
+    qualityLab: `${import.meta.env.BASE_URL}src/assets/images/quality_control_lab_1797269570370.webp`,
   },
 } as const;
 
